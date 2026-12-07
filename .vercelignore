@@ -1,0 +1,11 @@
+node_modules
+tests
+tools
+test-results
+playwright-report
+.shots
+package.json
+package-lock.json
+playwright.config.ts
+.npmrc
+README.md

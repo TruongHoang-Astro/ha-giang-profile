@@ -2,1335 +2,456 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Hà Giang — Trưởng nhóm Marketing | NR Global</title>
-  <meta name="description" content="Hồ sơ năng lực Hà Giang — Trưởng nhóm Marketing, Điều phối và triển khai Hệ thống Marketing Online tại NR Global." />
+  <meta name="description" content="Hồ sơ năng lực Hà Giang — Trưởng nhóm Marketing, điều phối và triển khai Hệ thống Marketing Online tại NR Global." />
+  <meta name="theme-color" content="#F2EBE2" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Hà Giang — Trưởng nhóm Marketing | NR Global" />
+  <meta property="og:description" content="Hồ sơ năng lực: thấu hiểu, điều phối, thương hiệu và tăng trưởng cho doanh nghiệp qua Hệ thống Marketing Online." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      /* Palette — Giấy kem ấm, nâu mực trầm, đỏ rượu vang duy nhất */
-      --bg: #f3ede5;
-      --bg-deep: #eae1d6;
-      --surface: #faf7f2;
-      --ink: #2b241f;
-      --ink-2: #5b5148;
-      --ink-3: #85786c;
-      --line: #d9cec1;
-      --line-strong: #b8a898;
-      --accent: #8c1d18;
-      --accent-hover: #6e1410;
-
-      /* Typography */
-      --font-serif: "Cormorant Garamond", Georgia, serif;
-      --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
-
-      /* Layout */
-      --container: 1280px;
-      --gutter: clamp(20px, 4vw, 56px);
-      --radius: 2px;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--font-sans);
-      font-size: 15px;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    ::selection {
-      background: var(--accent);
-      color: #faf7f2;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--container);
-      margin: 0 auto;
-      padding-left: var(--gutter);
-      padding-right: var(--gutter);
-    }
-
-    .caps-label {
-      font-family: var(--font-sans);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-    }
-
-    /* Topbar tối giản kiểu tạp chí */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(243, 237, 229, 0.94);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 62px;
-      gap: 20px;
-    }
-
-    .brand {
-      font-family: var(--font-serif);
-      font-size: 26px;
-      font-style: italic;
-      font-weight: 600;
-      color: var(--accent);
-      letter-spacing: -0.01em;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav a {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ink-2);
-      padding: 4px 0;
-      border-bottom: 1px solid transparent;
-      transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
-    }
-
-    .nav a:hover,
-    .nav a.is-active {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    .topbar-cta {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      padding: 8px 16px;
-      border-radius: var(--radius);
-      transition: background 0.2s var(--ease), color 0.2s var(--ease);
-    }
-
-    .topbar-cta:hover {
-      background: var(--accent);
-      color: var(--surface);
-    }
-
-    /* HERO — Cảm hứng bố cục Editorial 3 cột như ảnh mẫu */
-    .hero {
-      border-bottom: 1px solid var(--line);
-      background: var(--bg);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 3.6fr 4.4fr 4fr;
-      gap: 0;
-      align-items: stretch;
-    }
-
-    /* Cột 1: Chân dung Hà Giang căn giữa đẹp, cắt bớt khoảng trắng thừa trên đầu */
-    .hero-portrait-col {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 16px;
-      padding: clamp(28px, 3.5vw, 44px) clamp(20px, 2.5vw, 32px) clamp(28px, 3.5vw, 44px) 0;
-      border-right: 1px solid var(--line);
-    }
-
-    .portrait-meta {
-      font-size: 10px;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-    }
-
-    .portrait-wrap {
-      width: 100%;
-      aspect-ratio: 3 / 4;
-      overflow: hidden;
-      background: var(--bg);
-    }
-
-    .portrait-wrap img {
-      width: 100%;
-      height: 100%;
-      display: block;
-      object-fit: cover;
-      object-position: center 24%;
-      /* Hòa nền trắng của ảnh chân dung vào nền giấy kem ấm */
-      mix-blend-mode: multiply;
-      filter: contrast(1.04) saturate(0.96);
-    }
-
-    /* Cột 2: Tên Hà Giang đỏ rượu vang + ABOUT + Giới thiệu */
-    .hero-about-col {
-      padding: clamp(28px, 3.5vw, 44px) clamp(24px, 3vw, 40px);
-      border-right: 1px solid var(--line);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 18px;
-    }
-
-    .hero-signature {
-      font-family: var(--font-serif);
-      font-size: clamp(3.4rem, 5.4vw, 4.9rem);
-      font-style: italic;
-      font-weight: 600;
-      line-height: 0.92;
-      letter-spacing: -0.02em;
-      color: var(--accent);
-    }
-
-    .hero-about-tag {
-      font-family: var(--font-serif);
-      font-size: 14px;
-      letter-spacing: 0.34em;
-      text-transform: uppercase;
-      color: var(--ink-2);
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--line);
-      width: fit-content;
-    }
-
-    .hero-story {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-family: var(--font-serif);
-      font-size: 17px;
-      line-height: 1.58;
-      color: var(--ink);
-    }
-
-    .hero-story strong {
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-top: 8px;
-    }
-
-    .btn-accent {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 20px;
-      background: var(--accent);
-      color: var(--surface);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      border-radius: var(--radius);
-      transition: background 0.2s var(--ease);
-    }
-
-    .btn-accent:hover {
-      background: var(--accent-hover);
-    }
-
-    .btn-ghost {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border: 1px solid var(--line-strong);
-      color: var(--ink);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      border-radius: var(--radius);
-      transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
-    }
-
-    .btn-ghost:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    /* Cột 3: 4 trụ cột năng lực + Châm ngôn đỏ rượu vang */
-    .hero-pillars-col {
-      padding: clamp(28px, 3.5vw, 44px) 0 clamp(28px, 3.5vw, 44px) clamp(24px, 3vw, 38px);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .pillars-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .pillar-item {
-      display: grid;
-      grid-template-columns: 32px 1fr;
-      gap: 14px;
-      align-items: start;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .pillar-item:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .pillar-num {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-style: italic;
-      font-weight: 600;
-      color: var(--accent);
-      line-height: 1.2;
-      padding-top: 2px;
-    }
-
-    .pillar-title {
-      font-family: var(--font-serif);
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink);
-      margin-bottom: 4px;
-    }
-
-    .pillar-desc {
-      font-size: 13.5px;
-      color: var(--ink-2);
-      line-height: 1.6;
-    }
-
-    .hero-quote-box {
-      padding-top: 24px;
-      border-top: 1px solid var(--line);
-      text-align: center;
-    }
-
-    .hero-quote {
-      font-family: var(--font-serif);
-      font-size: clamp(1.35rem, 2vw, 1.65rem);
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1.35;
-      color: var(--accent);
-    }
-
-    .hero-keywords {
-      margin-top: 16px;
-      padding-top: 12px;
-      border-top: 1px solid var(--line);
-      font-size: 10px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-    }
-
-    /* Dải Con số biết nói */
-    .stats-band {
-      background: var(--surface);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-    }
-
-    .stat-item {
-      padding: 36px 28px;
-      border-right: 1px solid var(--line);
-    }
-
-    .stat-item:first-child {
-      padding-left: 0;
-    }
-
-    .stat-item:last-child {
-      border-right: none;
-      padding-right: 0;
-    }
-
-    .stat-num {
-      font-family: var(--font-serif);
-      font-size: clamp(2.6rem, 4.2vw, 3.8rem);
-      font-weight: 600;
-      line-height: 1;
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-      margin-bottom: 10px;
-    }
-
-    .stat-text {
-      font-size: 13.5px;
-      color: var(--ink-2);
-      line-height: 1.55;
-    }
-
-    /* Section Editorial chung */
-    .section {
-      padding: clamp(64px, 7.5vw, 108px) 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-alt {
-      background: var(--surface);
-    }
-
-    .section-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 36px;
-      align-items: start;
-    }
-
-    .section-aside {
-      grid-column: span 4;
-      position: sticky;
-      top: 88px;
-    }
-
-    .section-heading {
-      font-family: var(--font-serif);
-      font-size: clamp(2.1rem, 3.6vw, 3.2rem);
-      font-weight: 600;
-      line-height: 1.08;
-      letter-spacing: -0.015em;
-      color: var(--ink);
-      margin-top: 12px;
-    }
-
-    .section-heading em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .section-lead {
-      margin-top: 14px;
-      font-size: 14px;
-      color: var(--ink-2);
-      max-width: 32ch;
-      line-height: 1.65;
-    }
-
-    .section-body {
-      grid-column: span 8;
-    }
-
-    /* Danh sách Năng lực dạng bảng mảnh */
-    .cap-list {
-      border-top: 1px solid var(--line-strong);
-    }
-
-    .cap-row {
-      display: grid;
-      grid-template-columns: 56px 210px 1fr;
-      gap: 20px;
-      padding: 24px 0;
-      border-bottom: 1px solid var(--line);
-      align-items: start;
-    }
-
-    .cap-idx {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-style: italic;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .cap-title {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-weight: 600;
-      line-height: 1.25;
-      color: var(--ink);
-    }
-
-    .cap-desc {
-      font-size: 14.5px;
-      color: var(--ink-2);
-      line-height: 1.7;
-    }
-
-    /* Dự án thực tế */
-    .projects-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 24px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--line-strong);
-      margin-bottom: 40px;
-    }
-
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      appearance: none;
-      background: transparent;
-      border: 1px solid var(--line-strong);
-      color: var(--ink-2);
-      font-family: var(--font-sans);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      padding: 8px 14px;
-      border-radius: var(--radius);
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
-    }
-
-    .filter-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .filter-btn.is-active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: var(--surface);
-    }
-
-    .projects-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 44px;
-    }
-
-    .project-card {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-    }
-
-    .project-card.is-hidden {
-      display: none;
-    }
-
-    .project-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 26px 32px;
-      background: var(--surface);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .project-kicker {
-      font-size: 11px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 6px;
-      font-weight: 500;
-    }
-
-    .project-name {
-      font-family: var(--font-serif);
-      font-size: clamp(1.8rem, 3vw, 2.4rem);
-      font-weight: 600;
-      line-height: 1.1;
-      color: var(--ink);
-    }
-
-    .project-sub {
-      margin-top: 4px;
-      font-size: 13.5px;
-      color: var(--ink-2);
-    }
-
-    .proof-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border: 1px solid var(--accent);
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      border-radius: var(--radius);
-      transition: all 0.2s var(--ease);
-    }
-
-    .proof-link:hover {
-      background: var(--accent);
-      color: var(--surface);
-    }
-
-    .project-cols {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-
-    .project-col {
-      padding: 26px 30px;
-      border-right: 1px solid var(--line);
-    }
-
-    .project-col:last-child {
-      border-right: none;
-    }
-
-    .project-col-title {
-      font-family: var(--font-serif);
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink);
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--line);
-      display: flex;
-      justify-content: space-between;
-    }
-
-    .project-col-title span {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .project-col ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .project-col li {
-      font-size: 14px;
-      color: var(--ink-2);
-      line-height: 1.65;
-      padding-left: 16px;
-      position: relative;
-    }
-
-    .project-col li::before {
-      content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-    }
-
-    .project-col li strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    /* Quy trình 3 bước */
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border-top: 1px solid var(--line-strong);
-      border-left: 1px solid var(--line);
-    }
-
-    .process-card {
-      background: var(--surface);
-      padding: 32px 28px;
-      border-right: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .process-num {
-      font-family: var(--font-serif);
-      font-size: 40px;
-      font-style: italic;
-      font-weight: 600;
-      line-height: 1;
-      color: var(--accent);
-    }
-
-    .process-title {
-      font-family: var(--font-serif);
-      font-size: 24px;
-      font-weight: 600;
-      color: var(--ink);
-      margin: 14px 0 10px;
-    }
-
-    .process-desc {
-      font-size: 14px;
-      color: var(--ink-2);
-      line-height: 1.7;
-    }
-
-    /* Footer ấm & tinh tế */
-    .footer-band {
-      background: var(--bg-deep);
-      padding: clamp(56px, 7vw, 92px) 0 36px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 36px;
-      padding-bottom: 48px;
-      border-bottom: 1px solid var(--line-strong);
-    }
-
-    .footer-left {
-      grid-column: span 7;
-    }
-
-    .footer-title {
-      font-family: var(--font-serif);
-      font-size: clamp(2rem, 3.8vw, 3.2rem);
-      font-weight: 600;
-      line-height: 1.12;
-      color: var(--ink);
-      margin-top: 12px;
-      max-width: 18ch;
-    }
-
-    .footer-title em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .footer-note {
-      margin-top: 16px;
-      font-size: 14.5px;
-      color: var(--ink-2);
-      max-width: 44ch;
-    }
-
-    .footer-right {
-      grid-column: span 5;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .info-list {
-      border-top: 1px solid var(--line-strong);
-    }
-
-    .info-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 13px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 14px;
-    }
-
-    .info-row span:first-child {
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-    }
-
-    .info-row span:last-child,
-    .info-row a {
-      font-weight: 500;
-      color: var(--ink);
-      text-align: right;
-    }
-
-    .info-row a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    .footer-bottom {
-      padding-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-    }
-
-    /* Responsive */
-    @media (max-width: 1080px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        min-height: auto;
-      }
-
-      .hero-portrait-col {
-        border-right: none;
-        border-bottom: 1px solid var(--line);
-        padding: 48px 0 0;
-        align-items: center;
-      }
-
-      .portrait-meta {
-        position: static;
-        margin-bottom: 16px;
-      }
-
-      .hero-about-col {
-        border-right: none;
-        border-bottom: 1px solid var(--line);
-        padding: 40px 0;
-      }
-
-      .hero-pillars-col {
-        padding: 40px 0;
-      }
-
-      .stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .stat-item:nth-child(2) {
-        border-right: none;
-      }
-
-      .stat-item:nth-child(1),
-      .stat-item:nth-child(2) {
-        border-bottom: 1px solid var(--line);
-      }
-
-      .stat-item:nth-child(3) {
-        padding-left: 0;
-      }
-
-      .section-aside,
-      .section-body,
-      .footer-left,
-      .footer-right {
-        grid-column: span 12;
-        position: static;
-      }
-
-      .project-cols,
-      .process-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .project-col {
-        border-right: none;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .project-col:last-child {
-        border-bottom: none;
-      }
-    }
-
-    @media (max-width: 720px) {
-      .nav {
-        display: none;
-      }
-
-      .stats-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .stat-item {
-        padding: 24px 0;
-        border-right: none;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .stat-item:last-child {
-        border-bottom: none;
-      }
-
-      .cap-row {
-        grid-template-columns: 1fr;
-        gap: 6px;
-      }
-
-      .project-top,
-      .project-col {
-        padding: 22px 20px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-      *, *::before, *::after {
-        transition: none !important;
-      }
-    }
-
-    @media print {
-      .topbar, .filter-bar, .hero-actions {
-        display: none !important;
-      }
-      .project-card.is-hidden {
-        display: block !important;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300..700;1,300..600&family=Great+Vibes&display=swap" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/boot.js"></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
 
-  <!-- Thanh điều hướng -->
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="#top" class="brand">Hà Giang</a>
-      <nav class="nav" aria-label="Điều hướng chính">
+  <!-- Thanh đầu trang: trong suốt trên tường nắng, có nền khi cuộn -->
+  <header class="site-head" data-head>
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="Hà Giang, về đầu trang">Hà Giang</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Mục lục</button>
+      <nav id="site-nav" class="site-nav" aria-label="Điều hướng chính">
         <a href="#top">Giới thiệu</a>
         <a href="#nang-luc">Năng lực</a>
-        <a href="#du-an">Dự án thực tế</a>
+        <a href="#du-an">Dự án</a>
         <a href="#quy-trinh">Quy trình</a>
+        <a href="#lien-he" class="nav-cta">Kết nối</a>
       </nav>
-      <a href="#lien-he" class="topbar-cta">Kết nối</a>
     </div>
   </header>
 
-  <!-- HERO: Bố cục 3 cột Editorial (Chân dung — About — 4 trụ cột & Châm ngôn) -->
-  <section id="top" class="hero">
-    <div class="container hero-grid">
+  <main id="noi-dung">
 
-      <!-- Cột trái: Ảnh chân dung Hà Giang -->
-      <div class="hero-portrait-col">
-        <span class="portrait-meta">NR GLOBAL · MARKETING LEAD</span>
-        <div class="portrait-wrap">
-          <img src="hagiang.jpg" alt="Hà Giang — Trưởng nhóm Marketing tại NR Global" />
-        </div>
+    <!-- HERO · Phòng nắng: tường kem, nắng xiên qua khung cửa đổ lên cả chân dung -->
+    <section id="top" class="hero" aria-labelledby="hero-name">
+      <div class="sun" aria-hidden="true">
+        <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMin slice" focusable="false">
+          <!-- Vùng bóng của căn phòng; các ô cửa sổ khoét lỗ (evenodd) thành vệt nắng -->
+          <path class="sun-shade" fill-rule="evenodd" d="M-300 -300H1900V1300H-300Z
+            M1060 30L1210 30L1136.5 205L986.5 205Z
+            M1226 30L1376 30L1302.5 205L1152.5 205Z
+            M979.8 221L1129.8 221L1056.3 396L906.3 396Z
+            M1145.8 221L1295.8 221L1222.3 396L1072.3 396Z
+            M899.6 412L1049.6 412L976.1 587L826.1 587Z
+            M1065.6 412L1215.6 412L1142.1 587L992.1 587Z
+            M360 -40L478 -40L410.8 120L292.8 120Z
+            M492 -40L610 -40L542.8 120L424.8 120Z
+            M286.9 134L404.9 134L337.7 294L219.7 294Z
+            M418.9 134L536.9 134L469.7 294L351.7 294Z" />
+        </svg>
+      </div>
+      <div class="sun-leaves" aria-hidden="true">
+        <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMin slice" focusable="false">
+          <g class="leaf-set">
+            <path class="leaf-stem" d="M1660 60C1520 112 1390 208 1188 352" />
+            <path class="leaf-stem" d="M1660 300C1560 330 1480 398 1404 472" />
+            <ellipse cx="1566" cy="100" rx="38" ry="12" transform="rotate(-28 1566 100)" />
+            <ellipse cx="1528" cy="140" rx="34" ry="11" transform="rotate(42 1528 140)" />
+            <ellipse cx="1474" cy="150" rx="40" ry="13" transform="rotate(-18 1474 150)" />
+            <ellipse cx="1446" cy="196" rx="32" ry="11" transform="rotate(58 1446 196)" />
+            <ellipse cx="1392" cy="200" rx="38" ry="12" transform="rotate(-34 1392 200)" />
+            <ellipse cx="1356" cy="246" rx="34" ry="12" transform="rotate(36 1356 246)" />
+            <ellipse cx="1302" cy="252" rx="40" ry="13" transform="rotate(-8 1302 252)" />
+            <ellipse cx="1276" cy="296" rx="30" ry="10" transform="rotate(62 1276 296)" />
+            <ellipse cx="1232" cy="304" rx="36" ry="12" transform="rotate(-40 1232 304)" />
+            <ellipse cx="1204" cy="346" rx="28" ry="10" transform="rotate(22 1204 346)" />
+            <ellipse cx="1502" cy="182" rx="26" ry="9" transform="rotate(74 1502 182)" />
+            <ellipse cx="1332" cy="286" rx="24" ry="9" transform="rotate(82 1332 286)" />
+            <ellipse cx="1590" cy="322" rx="34" ry="11" transform="rotate(-24 1590 322)" />
+            <ellipse cx="1546" cy="356" rx="30" ry="10" transform="rotate(48 1546 356)" />
+            <ellipse cx="1500" cy="372" rx="36" ry="12" transform="rotate(-30 1500 372)" />
+            <ellipse cx="1464" cy="416" rx="28" ry="10" transform="rotate(54 1464 416)" />
+            <ellipse cx="1420" cy="440" rx="32" ry="11" transform="rotate(-20 1420 440)" />
+          </g>
+        </svg>
       </div>
 
-      <!-- Cột giữa: Tên chữ ký + ABOUT + Câu chuyện -->
-      <div class="hero-about-col">
-        <h1 class="hero-signature">Hà Giang</h1>
-        <div class="hero-about-tag">ABOUT</div>
+      <div class="wrap hero-grid">
+        <figure class="hero-portrait">
+          <img src="hagiang.jpg" width="747" height="1024" alt="Chân dung Hà Giang mặc vest đen, khoanh tay, nhìn thẳng" fetchpriority="high" decoding="async" />
+        </figure>
 
-        <div class="hero-story">
-          <p>
-            Xin chào quý đối tác, mình là <strong>Hà Giang</strong> — Trưởng nhóm Marketing, điều phối và triển khai các dự án <strong>Hệ thống Marketing Online</strong> tại <strong>NR Global</strong> hơn 5 năm qua, bắt đầu từ những ngày còn là sinh viên thực tập.
-          </p>
-          <p>
-            Tốt nghiệp chuyên ngành Digital Marketing và đi qua nhiều lĩnh vực, nhưng có lẽ vị trí <strong>Project Manager</strong> đã chọn mình. Mình nhạy cảm, cầu toàn, cầu tiến và thích viết từ những điều quan sát, chiêm nghiệm, đọc, nghe và học mỗi ngày.
-          </p>
-          <p>
-            Vốn dĩ mỗi người có nhiều bản ngã và thái cực khác nhau; ở đây mình chọn giữ lại những điều rõ nét nhất trong cách mình nghĩ và đồng hành cùng doanh nghiệp.
-          </p>
-        </div>
-
-        <div class="hero-actions">
-          <a href="#du-an" class="btn-accent">Xem dự án thực tế →</a>
-          <a href="https://canva.link/" target="_blank" rel="noopener noreferrer" class="btn-ghost">Portfolio cá nhân ↗</a>
-        </div>
-      </div>
-
-      <!-- Cột phải: 4 trụ cột & Châm ngôn -->
-      <aside class="hero-pillars-col" aria-label="Triết lý và trụ cột công việc">
-        <div class="pillars-list">
-          <div class="pillar-item">
-            <div class="pillar-num">01</div>
-            <div>
-              <div class="pillar-title">Understanding</div>
-              <p class="pillar-desc">Thấu hiểu khách hàng để đồng hành sâu qua gói Hệ thống Marketing Online 6 tháng – 1 năm.</p>
-            </div>
+        <div class="hero-about">
+          <h1 id="hero-name" class="signature">Hà Giang</h1>
+          <p class="about-tag rise d2">About</p>
+          <div class="story rise d3">
+            <p>Xin chào quý đối tác, mình là <strong>Hà Giang</strong> — Trưởng nhóm Marketing, điều phối và triển khai các dự án <strong>Hệ thống Marketing Online</strong> tại <strong>NR Global</strong> hơn 5 năm qua, bắt đầu từ những ngày còn là sinh viên thực tập.</p>
+            <p>Tốt nghiệp chuyên ngành Digital Marketing và đi qua nhiều lĩnh vực, nhưng có lẽ vị trí <strong>Project Manager</strong> đã chọn mình. Mình nhạy cảm, cầu toàn, cầu tiến và thích viết từ những điều quan sát, chiêm nghiệm, đọc, nghe và học mỗi ngày.</p>
+            <p>Vốn dĩ mỗi người có nhiều bản ngã và thái cực khác nhau; ở đây mình chọn giữ lại những điều rõ nét nhất trong cách mình nghĩ và đồng hành cùng doanh nghiệp.</p>
           </div>
-
-          <div class="pillar-item">
-            <div class="pillar-num">02</div>
-            <div>
-              <div class="pillar-title">Leadership</div>
-              <p class="pillar-desc">Đầu mối liên kết liên phòng ban, điều phối đội ngũ hơn 20 nhân sự cấp trung đảm bảo chất lượng.</p>
-            </div>
-          </div>
-
-          <div class="pillar-item">
-            <div class="pillar-num">03</div>
-            <div>
-              <div class="pillar-title">Branding &amp; Content</div>
-              <p class="pillar-desc">Xây dựng kế hoạch hình ảnh, nội dung; kiến tạo thương hiệu mới hoặc làm mới thương hiệu cũ.</p>
-            </div>
-          </div>
-
-          <div class="pillar-item">
-            <div class="pillar-num">04</div>
-            <div>
-              <div class="pillar-title">Growth Strategy</div>
-              <p class="pillar-desc">Định hướng truyền thông số và chiến lược Meta Ads, Google Ads sát từng hành vi khách hàng.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-quote-box">
-          <p class="hero-quote">“Làm mới những khái niệm cũ và tạo ra sự khác biệt trong từng dự án.”</p>
-          <div class="hero-keywords">MARKETING LEAD &nbsp;|&nbsp; PROJECT MANAGER &nbsp;|&nbsp; BRANDING &nbsp;|&nbsp; NR GLOBAL</div>
-        </div>
-      </aside>
-
-    </div>
-  </section>
-
-  <!-- Những con số biết nói -->
-  <section class="stats-band" aria-label="Những con số biết nói">
-    <div class="container stats-grid">
-      <div class="stat-item">
-        <div class="stat-num">05+</div>
-        <p class="stat-text">Năm gắn bó cùng NR Global trong quản trị và điều phối dự án Digital Marketing.</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">100+</div>
-        <p class="stat-text">Doanh nghiệp và đối tác vừa &amp; lớn đã đồng hành tăng trưởng bền vững.</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">20+</div>
-        <p class="stat-text">Nhân sự cấp trung đang trực tiếp quản lý và điều phối triển khai dự án.</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-num">6–12</div>
-        <p class="stat-text">Tháng đồng hành xuyên suốt trong mỗi gói Hệ thống Marketing Online.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 01. Tôi giúp gì cho khách hàng? -->
-  <section id="nang-luc" class="section">
-    <div class="container section-grid">
-      <div class="section-aside">
-        <span class="caps-label">01 · Giá trị mang lại</span>
-        <h2 class="section-heading">Tôi giúp gì cho <em>khách hàng?</em></h2>
-        <p class="section-lead">
-          Tập trung vào sự chỉn chu, đồng bộ giữa nhận diện thương hiệu, trải nghiệm số và hiệu quả vận hành thực tế.
-        </p>
-      </div>
-
-      <div class="section-body">
-        <div class="cap-list">
-          <div class="cap-row">
-            <div class="cap-idx">01</div>
-            <div class="cap-title">Thấu hiểu &amp; Đồng hành dài hạn</div>
-            <p class="cap-desc">Thấu hiểu khách hàng là tác vụ quan trọng nhất để đồng hành qua gói Hệ thống Marketing Online 6 tháng đến 1 năm — hiểu rõ doanh nghiệp muốn gì và cần làm gì cho hiện tại lẫn tương lai.</p>
-          </div>
-          <div class="cap-row">
-            <div class="cap-idx">02</div>
-            <div class="cap-title">Đầu mối điều phối liên phòng ban</div>
-            <p class="cap-desc">Kết nối chặt chẽ giữa khách hàng và các bộ phận chuyên môn, kiểm soát tiến độ và chất lượng để mỗi dự án đạt hiệu quả cao nhất.</p>
-          </div>
-          <div class="cap-row">
-            <div class="cap-idx">03</div>
-            <div class="cap-title">Kế hoạch Hình ảnh &amp; Thương hiệu</div>
-            <p class="cap-desc">Xây dựng kế hoạch nội dung và hình ảnh đồng nhất; thiết lập nhận diện cho thương hiệu mới hoặc tái định vị, làm mới thương hiệu đã cũ.</p>
-          </div>
-          <div class="cap-row">
-            <div class="cap-idx">04</div>
-            <div class="cap-title">Chiến lược Truyền thông số</div>
-            <p class="cap-desc">Định hướng chiến lược quảng bá sản phẩm và truyền thông thương hiệu bài bản trên các nền tảng số.</p>
-          </div>
-          <div class="cap-row">
-            <div class="cap-idx">05</div>
-            <div class="cap-title">Chiến lược Ads Meta &amp; Google</div>
-            <p class="cap-desc">Xây dựng chiến lược quảng cáo Meta và Google sát từng đối tượng, phân khúc thị trường và hành vi ra quyết định của khách hàng.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02. Dự án thực tế -->
-  <section id="du-an" class="section section-alt">
-    <div class="container">
-      <div class="projects-head">
-        <div>
-          <span class="caps-label">02 · Case Study</span>
-          <h2 class="section-heading">Dự án <em>thực tế</em> đã triển khai</h2>
-        </div>
-        <div class="filter-bar" role="tablist" aria-label="Lọc dự án theo lĩnh vực">
-          <button class="filter-btn is-active" type="button" data-filter="all">Tất cả (03)</button>
-          <button class="filter-btn" type="button" data-filter="hotel">Khách sạn</button>
-          <button class="filter-btn" type="button" data-filter="spa">Spa &amp; Làm đẹp</button>
-          <button class="filter-btn" type="button" data-filter="travel">Du lịch &amp; Tour</button>
-        </div>
-      </div>
-
-      <div class="projects-stack">
-        <!-- Dự án 1 -->
-        <article class="project-card" data-category="hotel">
-          <div class="project-top">
-            <div>
-              <div class="project-kicker">Dự án 01 · Lĩnh vực Khách sạn</div>
-              <h3 class="project-name">Thành Danh Hotel</h3>
-              <p class="project-sub">Hệ thống Marketing Online &amp; Đồng bộ quản lý đặt phòng khách sạn</p>
-            </div>
-            <a href="https://thanhdanhhotel.vn/" target="_blank" rel="noopener noreferrer" class="proof-link">Xem minh chứng ↗</a>
-          </div>
-
-          <div class="project-cols">
-            <div class="project-col">
-              <div class="project-col-title">Khách cần <span>01</span></div>
-              <ul>
-                <li><strong>Branding:</strong> Logo và bộ nhận diện thương hiệu khách sạn.</li>
-                <li><strong>Website &amp; Maps:</strong> Thiết kế website, khởi tạo và tối ưu Google Maps.</li>
-                <li><strong>Social Media:</strong> Xây dựng Facebook, TikTok, Instagram.</li>
-                <li><strong>OTA &amp; KiotViet:</strong> Thiết lập Booking.com, Agoda, Traveloka, Trip.com và kết nối API/Channel Manager đồng bộ về KiotViet.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
-              <ul>
-                <li>Nghiên cứu nhu cầu, lên ý tưởng và triển khai hệ sinh thái Digital Marketing toàn diện từ nhận diện, định hướng UI/UX Website, Google Maps, Social Media đến các kênh OTA.</li>
-                <li>Phụ trách thiết lập luồng kết nối các kênh OTA với hệ thống KiotViet để đồng bộ truyền thông, kinh doanh và vận hành.</li>
-                <li>Quản lý, điều phối và kiểm soát chất lượng xuyên suốt đến khi bàn giao hệ thống.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
-              <ul>
-                <li>Bàn giao hệ sinh thái đầy đủ: bộ nhận diện, ấn phẩm, Website, Google Maps, Social Media và 04 kênh OTA.</li>
-                <li>Hoàn thiện luồng đồng bộ đặt phòng giữa OTA và KiotViet tập trung.</li>
-                <li>Tạo nền tảng thương hiệu chuyên nghiệp, mở rộng thị trường và tối ưu vận hành trực tuyến.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Dự án 2 -->
-        <article class="project-card" data-category="spa">
-          <div class="project-top">
-            <div>
-              <div class="project-kicker">Dự án 02 · Lĩnh vực Spa, Chăm sóc sắc đẹp</div>
-              <h3 class="project-name">PAM Spa Sora</h3>
-              <p class="project-sub">Tái nhận diện thương hiệu &amp; Hệ sinh thái Digital Marketing đa điểm chạm</p>
-            </div>
-            <a href="https://pamspasora.com/" target="_blank" rel="noopener noreferrer" class="proof-link">Xem minh chứng ↗</a>
-          </div>
-
-          <div class="project-cols">
-            <div class="project-col">
-              <div class="project-col-title">Khách cần <span>01</span></div>
-              <ul>
-                <li>Tái nhận diện thương hiệu và xây dựng hệ sinh thái Digital Marketing toàn diện cho lĩnh vực Spa, làm đẹp.</li>
-                <li>Làm mới hình ảnh thương hiệu, Website, Social Media, Google Maps, nội dung đa định dạng và SEO.</li>
-                <li>Đồng bộ các điểm chạm trực tuyến để nâng giá trị thương hiệu và tăng trưởng bền vững.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
-              <ul>
-                <li>Nghiên cứu nhu cầu, định hướng tái nhận diện: điều chỉnh logo, quy chuẩn thương hiệu và định hướng UI/UX Website.</li>
-                <li>Tối ưu Google Maps, phát triển Social Media, sản xuất nội dung đa định dạng và triển khai Facebook Ads, Google Ads.</li>
-                <li>Quản trị danh tiếng trực tuyến, tối ưu phản hồi đánh giá Google Maps; kiểm soát tiến độ và chất lượng dự án.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
-              <ul>
-                <li>Hoàn thiện hệ sinh thái đồng bộ từ tái nhận diện, Website, Social Media, Google Maps đến nội dung và quảng cáo trực tuyến.</li>
-                <li>Nâng cao tính chuyên nghiệp của hình ảnh thương hiệu trong mắt khách hàng.</li>
-                <li>Mở rộng tệp khách hàng tiềm năng và gia tăng cơ hội chuyển đổi dịch vụ.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-
-        <!-- Dự án 3 -->
-        <article class="project-card" data-category="travel">
-          <div class="project-top">
-            <div>
-              <div class="project-kicker">Dự án 03 · Lĩnh vực Du lịch, Tour</div>
-              <h3 class="project-name">Beyond Hoi An</h3>
-              <p class="project-sub">Định hướng “Discover Authentic Hoi An Through Local Eyes” tiếp cận khách quốc tế</p>
-            </div>
-            <a href="https://beyondhoian.com/" target="_blank" rel="noopener noreferrer" class="proof-link">Xem minh chứng ↗</a>
-          </div>
-
-          <div class="project-cols">
-            <div class="project-col">
-              <div class="project-col-title">Khách cần <span>01</span></div>
-              <ul>
-                <li>Xây dựng hệ sinh thái Digital Marketing toàn diện cho dịch vụ du lịch, Tour: Website, Social Media, nội dung đa định dạng, SEO và Google Business Profile.</li>
-                <li>Quảng bá trải nghiệm chân thực về văn hóa, ẩm thực và bản sắc Hội An tới du khách quốc tế.</li>
-                <li>Nâng cao giá trị thương hiệu và gia tăng chuyển đổi đặt Tour trực tuyến.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
-              <ul>
-                <li>Nghiên cứu khách hàng, định hướng UI/UX Website, phát triển Social Media và tối ưu Google Business Profile.</li>
-                <li>Sáng tạo nội dung truyền thông, thiết kế ấn phẩm, biên tập video, viết bài chuẩn SEO và tối ưu từ khóa.</li>
-                <li>Lên ý tưởng chiến dịch quảng bá Tour và ưu đãi; điều phối nhân sự và kiểm soát chất lượng xuyên suốt.</li>
-              </ul>
-            </div>
-            <div class="project-col">
-              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
-              <ul>
-                <li>Xây dựng hệ sinh thái Marketing đồng bộ từ Website, Social Media, Google Maps đến hệ thống nội dung SEO.</li>
-                <li>Phát triển hình ảnh thương hiệu chuyên nghiệp, tối ưu các điểm chạm trực tuyến.</li>
-                <li>Tạo nền tảng tiếp cận du khách quốc tế và gia tăng chuyển đổi đặt Tour bền vững.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03. Quy trình hỗ trợ khách hàng -->
-  <section id="quy-trinh" class="section">
-    <div class="container section-grid">
-      <div class="section-aside">
-        <span class="caps-label">03 · Cách tôi đồng hành</span>
-        <h2 class="section-heading">Tôi hỗ trợ khách hàng <em>như thế nào?</em></h2>
-        <p class="section-lead">
-          Rõ ràng, minh bạch ở từng giai đoạn triển khai và luôn đặt hiệu quả thực tế của doanh nghiệp làm trọng tâm.
-        </p>
-      </div>
-
-      <div class="section-body">
-        <div class="process-grid">
-          <div class="process-card">
-            <div>
-              <div class="process-num">01</div>
-              <h3 class="process-title">Trước triển khai</h3>
-              <p class="process-desc">Lắng nghe, thấu hiểu nhu cầu khách hàng, nghiên cứu thị trường và hiện trạng doanh nghiệp. Từ đó tư vấn giải pháp và xây dựng định hướng Marketing phù hợp mục tiêu kinh doanh.</p>
-            </div>
-          </div>
-          <div class="process-card">
-            <div>
-              <div class="process-num">02</div>
-              <h3 class="process-title">Trong triển khai</h3>
-              <p class="process-desc">Là đầu mối kết nối giữa khách hàng và đội ngũ chuyên môn. Trực tiếp lập kế hoạch, điều phối nhân sự, quản lý tiến độ, kiểm soát chất lượng, cập nhật kết quả và xử lý phát sinh.</p>
-            </div>
-          </div>
-          <div class="process-card">
-            <div>
-              <div class="process-num">03</div>
-              <h3 class="process-title">Khi bàn giao</h3>
-              <p class="process-desc">Kiểm tra, nghiệm thu, tổng hợp kết quả và bàn giao các hạng mục đã triển khai. Hướng dẫn khách hàng quản trị, vận hành hệ thống và đề xuất định hướng giai đoạn tiếp theo.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Liên hệ & Footer -->
-  <footer id="lien-he" class="footer-band">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-left">
-          <span class="caps-label">04 · Kết nối hợp tác</span>
-          <h2 class="footer-title">Cùng tạo nên <em>sự khác biệt</em> cho dự án của bạn.</h2>
-          <p class="footer-note">
-            Mọi trao đổi hợp tác và tư vấn gói Hệ thống Marketing Online được tiếp nhận qua các kênh chính thức của công ty NR Global.
+          <p class="hero-links rise d4">
+            <a class="text-link text-link--accent" href="#du-an">Xem dự án thực tế <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="https://canva.link/" target="_blank" rel="noopener noreferrer">Portfolio cá nhân <span aria-hidden="true">↗</span><span class="sr-only"> (mở thẻ mới)</span></a>
           </p>
         </div>
 
-        <div class="footer-right">
-          <div class="info-list">
-            <div class="info-row">
-              <span>Họ tên</span>
-              <span>Hà Giang</span>
-            </div>
-            <div class="info-row">
-              <span>Chức danh</span>
-              <span>Trưởng nhóm Marketing (PM)</span>
-            </div>
-            <div class="info-row">
-              <span>Kênh liên hệ</span>
-              <span>Các kênh chính thức của NR Global</span>
-            </div>
-            <div class="info-row">
-              <span>Portfolio</span>
-              <a href="https://canva.link/" target="_blank" rel="noopener noreferrer">canva.link ↗</a>
-            </div>
-          </div>
+        <aside class="hero-side" aria-labelledby="pillars-title">
+          <h2 id="pillars-title" class="sr-only">Bốn trụ cột trong công việc</h2>
+          <ol class="pillars">
+            <li class="pillar rise d2">
+              <span class="pillar-mark" aria-hidden="true">
+                <svg class="pillar-icon" viewBox="0 0 48 48" focusable="false">
+                  <path d="M4 24C12 12.5 36 12.5 44 24C36 35.5 12 35.5 4 24Z" />
+                  <circle cx="24" cy="24" r="7" />
+                  <circle cx="24" cy="24" r="2.2" />
+                  <path d="M24 10.4V5.6M15.2 12.3L13 8.6M32.8 12.3L35 8.6" />
+                </svg>
+                <span class="stem"></span>
+              </span>
+              <div>
+                <h3 class="pillar-title">Understanding</h3>
+                <p class="pillar-text">Thấu hiểu khách hàng để đồng hành sâu qua gói Hệ thống Marketing Online 6 tháng – 1 năm.</p>
+              </div>
+            </li>
+            <li class="pillar rise d3">
+              <span class="pillar-mark" aria-hidden="true">
+                <svg class="pillar-icon" viewBox="0 0 48 48" focusable="false">
+                  <path class="faint" d="M24 7L40 18.6L33.9 37.4H14.1L8 18.6Z" />
+                  <path d="M24 24L24 7M24 24L40 18.6M24 24L33.9 37.4M24 24L14.1 37.4M24 24L8 18.6" />
+                  <circle class="dot" cx="24" cy="24" r="3.4" />
+                  <circle class="dot" cx="24" cy="7" r="2.2" />
+                  <circle class="dot" cx="40" cy="18.6" r="2.2" />
+                  <circle class="dot" cx="33.9" cy="37.4" r="2.2" />
+                  <circle class="dot" cx="14.1" cy="37.4" r="2.2" />
+                  <circle class="dot" cx="8" cy="18.6" r="2.2" />
+                </svg>
+                <span class="stem"></span>
+              </span>
+              <div>
+                <h3 class="pillar-title">Leadership</h3>
+                <p class="pillar-text">Đầu mối liên kết liên phòng ban, điều phối đội ngũ hơn 20 nhân sự cấp trung đảm bảo chất lượng.</p>
+              </div>
+            </li>
+            <li class="pillar rise d4">
+              <span class="pillar-mark" aria-hidden="true">
+                <svg class="pillar-icon" viewBox="0 0 48 48" focusable="false">
+                  <path d="M17 5H31L35.5 23.5L24 44L12.5 23.5Z" />
+                  <path d="M14.8 14H33.2" />
+                  <circle cx="24" cy="26" r="2.6" />
+                  <path d="M24 28.6V44" />
+                </svg>
+                <span class="stem"></span>
+              </span>
+              <div>
+                <h3 class="pillar-title">Branding &amp; Content</h3>
+                <p class="pillar-text">Xây dựng kế hoạch hình ảnh, nội dung; kiến tạo thương hiệu mới hoặc làm mới thương hiệu cũ.</p>
+              </div>
+            </li>
+            <li class="pillar rise d5">
+              <span class="pillar-mark" aria-hidden="true">
+                <svg class="pillar-icon" viewBox="0 0 48 48" focusable="false">
+                  <path d="M7 43H41" />
+                  <path d="M24 43C24 35 23.2 26 25.2 14" />
+                  <path d="M24 32C17 32 12.6 27.4 12.6 21.6C19 21.6 24 25.6 24 32Z" />
+                  <path d="M24.6 23C30.4 23 35.6 19 36.4 12.4C30.4 12.4 25.2 15.6 24.6 23Z" />
+                  <path d="M25.2 14C23.2 10.6 23.8 7.4 26.2 4.6C28.2 7.8 27.8 11 25.2 14Z" />
+                </svg>
+                <span class="stem"></span>
+              </span>
+              <div>
+                <h3 class="pillar-title">Growth Strategy</h3>
+                <p class="pillar-text">Định hướng truyền thông số và chiến lược Meta Ads, Google Ads sát từng hành vi khách hàng.</p>
+              </div>
+            </li>
+          </ol>
 
-          <div class="hero-actions">
-            <a href="https://canva.link/" target="_blank" rel="noopener noreferrer" class="btn-accent">Mở Portfolio Canva ↗</a>
-            <button type="button" class="btn-ghost" onclick="window.print()" style="background: transparent; cursor: pointer;">Lưu bản PDF</button>
+          <figure class="motto rise d6">
+            <blockquote>
+              <p>“Làm mới những khái niệm cũ và tạo ra sự khác biệt trong từng dự án.”</p>
+            </blockquote>
+          </figure>
+          <p class="keywords rise d6"><span class="kw-group"><span>Marketing Lead</span><span>Project Manager</span></span><span class="kw-group"><span>Branding</span><span>NR Global</span></span></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Mặt bàn gỗ óc chó: những con số -->
+    <section class="table" aria-labelledby="facts-title">
+      <h2 id="facts-title" class="sr-only">Những con số</h2>
+      <ul class="wrap facts">
+        <li class="fact reveal">
+          <p class="fact-num">05<span class="plus">+</span></p>
+          <p class="fact-text">Năm gắn bó cùng NR Global trong quản trị và điều phối dự án Digital Marketing.</p>
+        </li>
+        <li class="fact reveal">
+          <p class="fact-num">100<span class="plus">+</span></p>
+          <p class="fact-text">Doanh nghiệp và đối tác vừa &amp; lớn đã đồng hành tăng trưởng bền vững.</p>
+        </li>
+        <li class="fact reveal">
+          <p class="fact-num">20<span class="plus">+</span></p>
+          <p class="fact-text">Nhân sự cấp trung đang trực tiếp quản lý và điều phối triển khai dự án.</p>
+        </li>
+        <li class="fact reveal">
+          <p class="fact-num">6–12</p>
+          <p class="fact-text">Tháng đồng hành xuyên suốt trong mỗi gói Hệ thống Marketing Online.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- I · Năng lực -->
+    <section id="nang-luc" class="sec" aria-labelledby="nang-luc-title">
+      <div class="wrap sec-grid">
+        <header class="sec-head sec-head--sticky reveal">
+          <p class="kicker"><span class="kicker-num">I</span>Giá trị mang lại</p>
+          <h2 id="nang-luc-title" class="sec-title">
+            <span class="script">Năng lực</span>
+            <span class="caps">Tôi giúp gì cho khách hàng</span>
+          </h2>
+          <p class="sec-lead">Tập trung vào sự chỉn chu, đồng bộ giữa nhận diện thương hiệu, trải nghiệm số và hiệu quả vận hành thực tế.</p>
+        </header>
+
+        <ol class="sec-body caps-list">
+          <li class="cap reveal">
+            <span class="cap-num" aria-hidden="true">i.</span>
+            <h3 class="cap-title">Thấu hiểu &amp; Đồng hành dài hạn</h3>
+            <p>Thấu hiểu khách hàng là tác vụ quan trọng nhất để đồng hành qua gói Hệ thống Marketing Online 6 tháng đến 1 năm — hiểu rõ doanh nghiệp muốn gì và cần làm gì cho hiện tại lẫn tương lai.</p>
+          </li>
+          <li class="cap reveal">
+            <span class="cap-num" aria-hidden="true">ii.</span>
+            <h3 class="cap-title">Đầu mối điều phối liên phòng ban</h3>
+            <p>Kết nối chặt chẽ giữa khách hàng và các bộ phận chuyên môn, kiểm soát tiến độ và chất lượng để mỗi dự án đạt hiệu quả cao nhất.</p>
+          </li>
+          <li class="cap reveal">
+            <span class="cap-num" aria-hidden="true">iii.</span>
+            <h3 class="cap-title">Kế hoạch Hình ảnh &amp; Thương hiệu</h3>
+            <p>Xây dựng kế hoạch nội dung và hình ảnh đồng nhất; thiết lập nhận diện cho thương hiệu mới hoặc tái định vị, làm mới thương hiệu đã cũ.</p>
+          </li>
+          <li class="cap reveal">
+            <span class="cap-num" aria-hidden="true">iv.</span>
+            <h3 class="cap-title">Chiến lược Truyền thông số</h3>
+            <p>Định hướng chiến lược quảng bá sản phẩm và truyền thông thương hiệu bài bản trên các nền tảng số.</p>
+          </li>
+          <li class="cap reveal">
+            <span class="cap-num" aria-hidden="true">v.</span>
+            <h3 class="cap-title">Chiến lược Ads Meta &amp; Google</h3>
+            <p>Xây dựng chiến lược quảng cáo Meta và Google sát từng đối tượng, phân khúc thị trường và hành vi ra quyết định của khách hàng.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- II · Dự án thực tế -->
+    <section id="du-an" class="sec sec--shade" aria-labelledby="du-an-title">
+      <div class="wrap">
+        <div class="proj-top">
+          <header class="sec-head reveal">
+            <p class="kicker"><span class="kicker-num">II</span>Case study</p>
+            <h2 id="du-an-title" class="sec-title">
+              <span class="script">Dự án</span>
+              <span class="caps">Thực tế đã triển khai</span>
+            </h2>
+          </header>
+          <div class="filter reveal" role="group" aria-label="Lọc dự án theo lĩnh vực">
+            <button type="button" data-filter="tat-ca" aria-pressed="true">Tất cả <span class="filter-count">03</span></button>
+            <button type="button" data-filter="khach-san" aria-pressed="false">Khách sạn</button>
+            <button type="button" data-filter="spa" aria-pressed="false">Spa &amp; Làm đẹp</button>
+            <button type="button" data-filter="du-lich" aria-pressed="false">Du lịch &amp; Tour</button>
           </div>
         </div>
-      </div>
+        <p id="filter-status" class="sr-only" aria-live="polite"></p>
 
-      <div class="footer-bottom">
-        <span>© HÀ GIANG · NR GLOBAL</span>
-        <span>HỒ SƠ NĂNG LỰC — HỆ THỐNG MARKETING ONLINE</span>
+        <div class="projects">
+          <!-- Dự án I -->
+          <article class="proj" data-category="khach-san" aria-labelledby="p1-name">
+            <header class="proj-intro reveal">
+              <p class="kicker"><span class="kicker-num">I</span>Lĩnh vực Khách sạn</p>
+              <h3 id="p1-name" class="proj-name">Thành Danh Hotel</h3>
+              <p class="proj-sub">Hệ thống Marketing Online &amp; đồng bộ quản lý đặt phòng khách sạn</p>
+              <a class="text-link text-link--accent" href="https://thanhdanhhotel.vn/" target="_blank" rel="noopener noreferrer">Xem minh chứng <span aria-hidden="true">↗</span><span class="sr-only"> Thành Danh Hotel (mở thẻ mới)</span></a>
+            </header>
+            <div class="proj-cols">
+              <section class="proj-col reveal" aria-label="Khách cần">
+                <h4>Khách cần</h4>
+                <ul>
+                  <li><strong>Branding:</strong> Logo và bộ nhận diện thương hiệu khách sạn.</li>
+                  <li><strong>Website &amp; Maps:</strong> Thiết kế website, khởi tạo và tối ưu Google Maps.</li>
+                  <li><strong>Social Media:</strong> Xây dựng Facebook, TikTok, Instagram.</li>
+                  <li><strong>OTA &amp; KiotViet:</strong> Thiết lập Booking.com, Agoda, Traveloka, Trip.com và kết nối API/Channel Manager đồng bộ về KiotViet.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Tôi trực tiếp làm">
+                <h4>Tôi trực tiếp làm</h4>
+                <ul>
+                  <li>Nghiên cứu nhu cầu, lên ý tưởng và triển khai hệ sinh thái Digital Marketing toàn diện từ nhận diện, định hướng UI/UX Website, Google Maps, Social Media đến các kênh OTA.</li>
+                  <li>Phụ trách thiết lập luồng kết nối các kênh OTA với hệ thống KiotViet để đồng bộ truyền thông, kinh doanh và vận hành.</li>
+                  <li>Quản lý, điều phối và kiểm soát chất lượng xuyên suốt đến khi bàn giao hệ thống.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Kết quả bàn giao">
+                <h4>Kết quả bàn giao</h4>
+                <ul>
+                  <li>Bàn giao hệ sinh thái đầy đủ: bộ nhận diện, ấn phẩm, Website, Google Maps, Social Media và 04 kênh OTA.</li>
+                  <li>Hoàn thiện luồng đồng bộ đặt phòng giữa OTA và KiotViet tập trung.</li>
+                  <li>Tạo nền tảng thương hiệu chuyên nghiệp, mở rộng thị trường và tối ưu vận hành trực tuyến.</li>
+                </ul>
+              </section>
+            </div>
+          </article>
+
+          <!-- Dự án II -->
+          <article class="proj" data-category="spa" aria-labelledby="p2-name">
+            <header class="proj-intro reveal">
+              <p class="kicker"><span class="kicker-num">II</span>Lĩnh vực Spa, Chăm sóc sắc đẹp</p>
+              <h3 id="p2-name" class="proj-name">PAM Spa Sora</h3>
+              <p class="proj-sub">Tái nhận diện thương hiệu &amp; hệ sinh thái Digital Marketing đa điểm chạm</p>
+              <a class="text-link text-link--accent" href="https://pamspasora.com/" target="_blank" rel="noopener noreferrer">Xem minh chứng <span aria-hidden="true">↗</span><span class="sr-only"> PAM Spa Sora (mở thẻ mới)</span></a>
+            </header>
+            <div class="proj-cols">
+              <section class="proj-col reveal" aria-label="Khách cần">
+                <h4>Khách cần</h4>
+                <ul>
+                  <li>Tái nhận diện thương hiệu và xây dựng hệ sinh thái Digital Marketing toàn diện cho lĩnh vực Spa, làm đẹp.</li>
+                  <li>Làm mới hình ảnh thương hiệu, Website, Social Media, Google Maps, nội dung đa định dạng và SEO.</li>
+                  <li>Đồng bộ các điểm chạm trực tuyến để nâng giá trị thương hiệu và tăng trưởng bền vững.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Tôi trực tiếp làm">
+                <h4>Tôi trực tiếp làm</h4>
+                <ul>
+                  <li>Nghiên cứu nhu cầu, định hướng tái nhận diện: điều chỉnh logo, quy chuẩn thương hiệu và định hướng UI/UX Website.</li>
+                  <li>Tối ưu Google Maps, phát triển Social Media, sản xuất nội dung đa định dạng và triển khai Facebook Ads, Google Ads.</li>
+                  <li>Quản trị danh tiếng trực tuyến, tối ưu phản hồi đánh giá Google Maps; kiểm soát tiến độ và chất lượng dự án.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Kết quả bàn giao">
+                <h4>Kết quả bàn giao</h4>
+                <ul>
+                  <li>Hoàn thiện hệ sinh thái đồng bộ từ tái nhận diện, Website, Social Media, Google Maps đến nội dung và quảng cáo trực tuyến.</li>
+                  <li>Nâng cao tính chuyên nghiệp của hình ảnh thương hiệu trong mắt khách hàng.</li>
+                  <li>Mở rộng tệp khách hàng tiềm năng và gia tăng cơ hội chuyển đổi dịch vụ.</li>
+                </ul>
+              </section>
+            </div>
+          </article>
+
+          <!-- Dự án III -->
+          <article class="proj" data-category="du-lich" aria-labelledby="p3-name">
+            <header class="proj-intro reveal">
+              <p class="kicker"><span class="kicker-num">III</span>Lĩnh vực Du lịch, Tour</p>
+              <h3 id="p3-name" class="proj-name">Beyond Hoi An</h3>
+              <p class="proj-sub">Định hướng “Discover Authentic Hoi An Through Local Eyes” tiếp cận khách quốc tế</p>
+              <a class="text-link text-link--accent" href="https://beyondhoian.com/" target="_blank" rel="noopener noreferrer">Xem minh chứng <span aria-hidden="true">↗</span><span class="sr-only"> Beyond Hoi An (mở thẻ mới)</span></a>
+            </header>
+            <div class="proj-cols">
+              <section class="proj-col reveal" aria-label="Khách cần">
+                <h4>Khách cần</h4>
+                <ul>
+                  <li>Xây dựng hệ sinh thái Digital Marketing toàn diện cho dịch vụ du lịch, Tour: Website, Social Media, nội dung đa định dạng, SEO và Google Business Profile.</li>
+                  <li>Quảng bá trải nghiệm chân thực về văn hóa, ẩm thực và bản sắc Hội An tới du khách quốc tế.</li>
+                  <li>Nâng cao giá trị thương hiệu và gia tăng chuyển đổi đặt Tour trực tuyến.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Tôi trực tiếp làm">
+                <h4>Tôi trực tiếp làm</h4>
+                <ul>
+                  <li>Nghiên cứu khách hàng, định hướng UI/UX Website, phát triển Social Media và tối ưu Google Business Profile.</li>
+                  <li>Sáng tạo nội dung truyền thông, thiết kế ấn phẩm, biên tập video, viết bài chuẩn SEO và tối ưu từ khóa.</li>
+                  <li>Lên ý tưởng chiến dịch quảng bá Tour và ưu đãi; điều phối nhân sự và kiểm soát chất lượng xuyên suốt.</li>
+                </ul>
+              </section>
+              <section class="proj-col reveal" aria-label="Kết quả bàn giao">
+                <h4>Kết quả bàn giao</h4>
+                <ul>
+                  <li>Xây dựng hệ sinh thái Marketing đồng bộ từ Website, Social Media, Google Maps đến hệ thống nội dung SEO.</li>
+                  <li>Phát triển hình ảnh thương hiệu chuyên nghiệp, tối ưu các điểm chạm trực tuyến.</li>
+                  <li>Tạo nền tảng tiếp cận du khách quốc tế và gia tăng chuyển đổi đặt Tour bền vững.</li>
+                </ul>
+              </section>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <!-- III · Quy trình đồng hành -->
+    <section id="quy-trinh" class="sec" aria-labelledby="quy-trinh-title">
+      <div class="wrap">
+        <div class="steps-top">
+          <header class="sec-head reveal">
+            <p class="kicker"><span class="kicker-num">III</span>Cách tôi đồng hành</p>
+            <h2 id="quy-trinh-title" class="sec-title">
+              <span class="script">Quy trình</span>
+              <span class="caps">Tôi hỗ trợ khách hàng như thế nào</span>
+            </h2>
+          </header>
+          <p class="sec-lead steps-lead reveal">Rõ ràng, minh bạch ở từng giai đoạn triển khai và luôn đặt hiệu quả thực tế của doanh nghiệp làm trọng tâm.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">i.</span>
+            <h3 class="step-title">Trước triển khai</h3>
+            <p>Lắng nghe, thấu hiểu nhu cầu khách hàng, nghiên cứu thị trường và hiện trạng doanh nghiệp. Từ đó tư vấn giải pháp và xây dựng định hướng Marketing phù hợp mục tiêu kinh doanh.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">ii.</span>
+            <h3 class="step-title">Trong triển khai</h3>
+            <p>Là đầu mối kết nối giữa khách hàng và đội ngũ chuyên môn. Trực tiếp lập kế hoạch, điều phối nhân sự, quản lý tiến độ, kiểm soát chất lượng, cập nhật kết quả và xử lý phát sinh.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">iii.</span>
+            <h3 class="step-title">Khi bàn giao</h3>
+            <p>Kiểm tra, nghiệm thu, tổng hợp kết quả và bàn giao các hạng mục đã triển khai. Hướng dẫn khách hàng quản trị, vận hành hệ thống và đề xuất định hướng giai đoạn tiếp theo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- IV · Kết nối hợp tác -->
+    <section id="lien-he" class="sec sec--shade sec--contact" aria-labelledby="lien-he-title">
+      <div class="wrap contact-grid">
+        <header class="contact-head reveal">
+          <p class="kicker"><span class="kicker-num">IV</span>Kết nối hợp tác</p>
+          <h2 id="lien-he-title" class="sec-title">
+            <span class="script">Kết nối</span>
+          </h2>
+          <p class="contact-line">Cùng tạo nên <em>sự khác biệt</em> cho dự án của bạn.</p>
+          <p class="contact-note">Mọi trao đổi hợp tác và tư vấn gói Hệ thống Marketing Online được tiếp nhận qua các kênh chính thức của công ty NR Global.</p>
+        </header>
+
+        <div class="contact-side reveal">
+          <dl class="info">
+            <div><dt>Họ tên</dt><dd>Hà Giang</dd></div>
+            <div><dt>Chức danh</dt><dd>Trưởng nhóm Marketing (PM)</dd></div>
+            <div><dt>Kênh liên hệ</dt><dd>Các kênh chính thức của NR Global</dd></div>
+            <div><dt>Portfolio</dt><dd><a class="plain-link" href="https://canva.link/" target="_blank" rel="noopener noreferrer">canva.link <span aria-hidden="true">↗</span><span class="sr-only"> (mở thẻ mới)</span></a></dd></div>
+          </dl>
+          <p class="contact-links">
+            <a class="text-link text-link--accent" href="https://canva.link/" target="_blank" rel="noopener noreferrer">Mở Portfolio Canva <span aria-hidden="true">↗</span><span class="sr-only"> (mở thẻ mới)</span></a>
+            <button class="text-link" type="button" data-print>Lưu bản PDF</button>
+          </p>
+        </div>
+
+        <div class="sign reveal">
+          <p class="sign-off">Trân trọng,</p>
+          <p class="signature signature--sm" aria-hidden="true">Hà Giang</p>
+          <p class="sign-role">Trưởng nhóm Marketing · NR Global</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>© Hà Giang · NR Global</span>
+      <span>Hồ sơ năng lực — Hệ thống Marketing Online</span>
     </div>
   </footer>
-
-  <script>
-    // Lọc dự án theo lĩnh vực
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.project-card');
-    filterBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const f = btn.dataset.filter;
-        filterBtns.forEach((b) => b.classList.remove('is-active'));
-        btn.classList.add('is-active');
-        cards.forEach((c) => c.classList.toggle('is-hidden', f !== 'all' && c.dataset.category !== f));
-      });
-    });
-
-    // Active nav theo vị trí cuộn
-    const navLinks = document.querySelectorAll('.nav a');
-    const secs = Array.from(navLinks).map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-    const obs = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) {
-          const id = e.target.getAttribute('id');
-          navLinks.forEach((l) => l.classList.toggle('is-active', l.getAttribute('href') === '#' + id));
-        }
-      });
-    }, { rootMargin: '-25% 0px -65% 0px' });
-    secs.forEach((s) => obs.observe(s));
-  </script>
 </body>
 </html>
