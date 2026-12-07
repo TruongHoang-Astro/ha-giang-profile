@@ -40,6 +40,22 @@
     update();
   }
 
+  /* 2b. Tên ở góc trên trái chỉ hiện khi tên lớn ở hero đã trôi khỏi màn hình */
+  const heroName = document.getElementById('hero-name');
+  if (head && heroName) {
+    if ('IntersectionObserver' in window) {
+      const nameWatch = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const gone = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+          head.classList.toggle('show-brand', gone);
+        });
+      }, { rootMargin: `-${head.offsetHeight}px 0px 0px 0px` });
+      nameWatch.observe(heroName);
+    } else {
+      head.classList.add('show-brand');
+    }
+  }
+
   /* 3. Mục lục trên điện thoại */
   const menuBtn = document.querySelector('.menu-btn');
   const nav = document.getElementById('site-nav');

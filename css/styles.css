@@ -187,11 +187,33 @@ strong { font-weight: 600; color: var(--text); }
 }
 
 .brand {
+  display: grid;
+  align-items: center;
   font-size: 2.15rem;
   line-height: 1;
   color: var(--accent);
   padding: 8px 4px 4px 0;
 }
+/* Hai lớp chồng cùng một ô: "NR Global" khi tên lớn còn trên màn hình,
+   "Hà Giang" khi tên lớn đã trôi khỏi — không lặp hai chữ "Hà Giang" */
+.brand > span {
+  grid-area: 1 / 1;
+  transition: opacity .45s var(--ease), transform .45s var(--ease), visibility .45s var(--ease);
+}
+.brand-org {
+  font-family: var(--f-serif);
+  font-size: .9375rem;
+  font-weight: 600;
+  letter-spacing: var(--track-wide);
+  text-transform: uppercase;
+  color: var(--text);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+}
+.js .site-head:not(.show-brand) .brand-org { opacity: 1; visibility: visible; transform: none; }
+.js .site-head:not(.show-brand) .brand-name { opacity: 0; visibility: hidden; transform: translateY(6px); }
+.js .site-head.show-brand .brand-org { transform: translateY(-6px); }
 
 .site-nav {
   display: flex;
@@ -290,8 +312,11 @@ strong { font-weight: 600; color: var(--text); }
   z-index: 1;
   /* Đứng ngay dưới thanh đầu trang và luôn lọt trọn trong màn hình đầu tiên */
   top: var(--head-h);
-  left: max(calc(var(--gutter) * .35), calc((100% - var(--wrap)) / 2 + var(--gutter) * .35));
-  width: min(33vw, 515px, calc((100svh - var(--head-h) - 12px) / 1.3708));
+  --pw: min(33vw, 515px, calc((100svh - var(--head-h) - 12px) / 1.3708));
+  /* Canh theo NGƯỜI trong ảnh (ảnh gốc có ~18% nền trắng bên trái), để mép người
+     thẳng hàng với lề trái của khung nội dung — cân với lề phải của cột trụ cột */
+  left: max(0px, calc(max(0px, (100% - var(--wrap)) / 2) + var(--gutter) - var(--pw) * .182));
+  width: var(--pw);
   mix-blend-mode: multiply;
   /* Mép dưới ảnh tan vào tường, không thành đường cắt ngang thân */
   -webkit-mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
@@ -940,6 +965,7 @@ strong { font-weight: 600; color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .brand > span { transform: none !important; }
 }
 
 /* ==========================================================================
@@ -1040,6 +1066,7 @@ strong { font-weight: 600; color: var(--text); }
   :root { --head-h: 64px; }
 
   .brand { font-size: 1.9rem; }
+  .brand-org { font-size: .8125rem; letter-spacing: .26em; }
   .menu-btn { display: inline-flex; }
 
   .js .site-nav {
@@ -1089,6 +1116,9 @@ strong { font-weight: 600; color: var(--text); }
   .hero-portrait {
     justify-self: center;
     width: 96%;
+    /* Bỏ phần tràn lề trái của bản tablet để ảnh nằm giữa */
+    margin-left: auto;
+    margin-right: auto;
     max-width: 418px;
     /* Cắt bớt khoảng nền trống phía trên đầu trong ảnh gốc */
     margin-top: -15%;
