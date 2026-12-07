@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hà Giang — Trưởng nhóm Marketing | NR Global</title>
+  <meta name="description" content="Hồ sơ năng lực Hà Giang — Trưởng nhóm Marketing, Điều phối và triển khai Hệ thống Marketing Online tại NR Global. Hơn 5 năm kinh nghiệm, đồng hành cùng hàng trăm doanh nghiệp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Palette — trung tính sắc nét + 1 màu nhấn phong cách agency hiện đại */
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --ink: #111111;
+      --ink-2: #4a4a48;
+      --ink-3: #767672;
+      --line: #dcdad3;
+      --line-strong: #111111;
+      --dark-bg: #111111;
+      --dark-surface: #1a1a1a;
+      --dark-line: #2d2d2d;
+      --dark-ink: #f7f6f2;
+      --dark-ink-2: #a8a8a3;
+      --accent: #6225e6;
+      --accent-dark: #4b18bc;
+      --accent-soft: #efe9fc;
+
+      /* Typography */
+      --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+      /* Geometry & Motion */
+      --radius: 2px;
+      --container: 1360px;
+      --gutter: clamp(20px, 4vw, 56px);
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ::selection {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .meta-label::before {
+      content: "■";
+      color: var(--accent);
+      font-size: 8px;
+      line-height: 1;
+    }
+
+    /* Top Bar / Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav a {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+
+    .nav a:hover,
+    .nav a.is-active {
+      color: var(--ink);
+      border-bottom-color: var(--accent);
+    }
+
+    .topbar-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: var(--ink);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      transition: background 0.2s var(--ease);
+    }
+
+    .topbar-cta:hover {
+      background: var(--accent);
+    }
+
+    /* Hero — Dark Agency Editorial Block */
+    .hero {
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      border-bottom: 1px solid var(--dark-line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 0;
+    }
+
+    .hero-main {
+      grid-column: span 8;
+      padding: clamp(56px, 8vw, 108px) clamp(24px, 4vw, 56px) clamp(48px, 6vw, 84px) 0;
+      border-right: 1px solid var(--dark-line);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .hero-kicker {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--dark-ink-2);
+    }
+
+    .hero-kicker .accent-square {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-size: clamp(3rem, 7.2vw, 6.25rem);
+      font-weight: 800;
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+      color: #ffffff;
+    }
+
+    .hero-role {
+      margin-top: 22px;
+      font-size: clamp(1.05rem, 1.8vw, 1.4rem);
+      font-weight: 400;
+      color: var(--dark-ink-2);
+      max-width: 38ch;
+      line-height: 1.45;
+    }
+
+    .hero-role strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .hero-motto {
+      border-left: 3px solid var(--accent);
+      padding-left: 20px;
+      max-width: 52ch;
+    }
+
+    .hero-motto-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--dark-ink-2);
+      margin-bottom: 6px;
+    }
+
+    .hero-motto p {
+      font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+      font-weight: 500;
+      color: #ffffff;
+      line-height: 1.45;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      background: var(--accent);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      transition: background 0.2s var(--ease);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-outline-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 20px;
+      border: 1px solid var(--dark-line);
+      color: var(--dark-ink);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+
+    .hero-side {
+      grid-column: span 4;
+      padding: clamp(32px, 4vw, 56px) 0 clamp(32px, 4vw, 56px) clamp(24px, 3.5vw, 48px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    /* Portrait frame — dễ thay ảnh thật */
+    .portrait-frame {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      background: var(--dark-surface);
+      border: 1px solid var(--dark-line);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px;
+    }
+
+    .portrait-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .portrait-placeholder-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--dark-ink-2);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .portrait-monogram {
+      font-size: clamp(4rem, 7vw, 6.5rem);
+      font-weight: 800;
+      letter-spacing: -0.06em;
+      line-height: 1;
+      color: #242424;
+      user-select: none;
+      align-self: center;
+    }
+
+    .portrait-caption {
+      border-top: 1px solid var(--dark-line);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--dark-ink-2);
+    }
+
+    .hero-meta-table {
+      border-top: 1px solid var(--dark-line);
+    }
+
+    .hero-meta-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--dark-line);
+      font-size: 13px;
+    }
+
+    .hero-meta-row span:first-child {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--dark-ink-2);
+    }
+
+    .hero-meta-row span:last-child {
+      color: #ffffff;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    /* Stats Strip — Những con số biết nói */
+    .stats-strip {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat-cell {
+      padding: 32px 28px;
+      border-right: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stat-cell:first-child {
+      padding-left: 0;
+    }
+
+    .stat-cell:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .stat-num {
+      font-size: clamp(2.25rem, 4vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-num span {
+      color: var(--accent);
+    }
+
+    .stat-desc {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+
+    /* Standard Section Layout — 12-col Asymmetric Grid */
+    .section {
+      padding: clamp(64px, 8vw, 112px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .section-aside {
+      grid-column: span 4;
+      position: sticky;
+      top: 92px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.2vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--ink-2);
+      max-width: 30ch;
+      line-height: 1.6;
+    }
+
+    .section-body {
+      grid-column: span 8;
+    }
+
+    /* Story / Hành trình */
+    .story-lead {
+      font-size: clamp(1.2rem, 2vw, 1.55rem);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 28px;
+    }
+
+    .story-lead strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .story-cols {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .story-cols p {
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.75;
+    }
+
+    .traits-bar {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--line-strong);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .trait-item {
+      padding: 16px 14px 16px 0;
+      border-right: 1px solid var(--line);
+      padding-left: 14px;
+    }
+
+    .trait-item:first-child {
+      padding-left: 0;
+    }
+
+    .trait-item:last-child {
+      border-right: none;
+    }
+
+    .trait-idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .trait-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Capabilities — Tôi giúp gì cho khách hàng (Hairline Table List) */
+    .cap-list {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .cap-row {
+      display: grid;
+      grid-template-columns: 72px 220px 1fr;
+      gap: 24px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+      transition: background 0.2s var(--ease);
+    }
+
+    .cap-num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      padding-top: 2px;
+    }
+
+    .cap-heading {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .cap-text {
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.65;
+    }
+
+    /* Case Studies — Dự án thực tế */
+    .projects-section {
+      background: var(--surface);
+    }
+
+    .projects-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line-strong);
+      margin-bottom: 40px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink-2);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 9px 14px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .filter-btn.is-active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .project-card {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      border-radius: var(--radius);
+    }
+
+    .project-card.is-hidden {
+      display: none;
+    }
+
+    .project-top {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+      padding: 28px 32px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      align-items: center;
+    }
+
+    .project-id-block {
+      grid-column: span 8;
+    }
+
+    .project-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .project-name {
+      font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    .project-subtitle {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    .project-proof-wrap {
+      grid-column: span 4;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .proof-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      background: var(--ink);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      border-radius: var(--radius);
+      transition: background 0.2s var(--ease);
+    }
+
+    .proof-link:hover {
+      background: var(--accent);
+    }
+
+    .proof-domain {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+    }
+
+    .project-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .project-col {
+      padding: 28px 32px;
+      border-right: 1px solid var(--line);
+    }
+
+    .project-col:last-child {
+      border-right: none;
+    }
+
+    .project-col-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .project-col-title span {
+      color: var(--accent);
+    }
+
+    .project-col p {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .project-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .project-col li {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.6;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .project-col li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+
+    .project-col li strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .project-scope-bar {
+      padding: 16px 32px;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 20px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .project-scope-bar strong {
+      color: var(--ink);
+    }
+
+    /* Process — Tôi hỗ trợ khách hàng như thế nào? */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line-strong);
+      border-left: 1px solid var(--line);
+    }
+
+    .process-step {
+      padding: 32px 28px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .process-num {
+      font-family: var(--font-mono);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+
+    .process-title {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .process-desc {
+      font-size: 15px;
+      color: var(--ink-2);
+      line-height: 1.7;
+    }
+
+    .process-foot {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* Contact / Footer — Dark Band */
+    .contact-band {
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      padding: clamp(64px, 8vw, 108px) 0 40px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 32px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid var(--dark-line);
+    }
+
+    .contact-left {
+      grid-column: span 7;
+    }
+
+    .contact-title {
+      font-size: clamp(2rem, 4.2vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      color: #ffffff;
+      margin-top: 16px;
+      max-width: 18ch;
+    }
+
+    .contact-note {
+      margin-top: 20px;
+      font-size: 15px;
+      color: var(--dark-ink-2);
+      max-width: 46ch;
+      line-height: 1.7;
+    }
+
+    .contact-right {
+      grid-column: span 5;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      border-left: 1px solid var(--dark-line);
+      padding-left: clamp(20px, 3vw, 40px);
+    }
+
+    .contact-list {
+      border-top: 1px solid var(--dark-line);
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--dark-line);
+    }
+
+    .contact-item-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--dark-ink-2);
+    }
+
+    .contact-item-val {
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+      text-align: right;
+    }
+
+    .contact-item a:hover {
+      color: #c4a7ff;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--dark-ink-2);
+    }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .hero-main {
+        grid-column: span 12;
+        border-right: none;
+        border-bottom: 1px solid var(--dark-line);
+        padding-right: 0;
+      }
+
+      .hero-side {
+        grid-column: span 12;
+        padding-left: 0;
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        align-items: end;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat-cell:nth-child(2) {
+        border-right: none;
+      }
+
+      .stat-cell:nth-child(1),
+      .stat-cell:nth-child(2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .stat-cell:nth-child(3) {
+        padding-left: 0;
+      }
+
+      .section-aside,
+      .section-body {
+        grid-column: span 12;
+        position: static;
+      }
+
+      .project-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .project-col {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .project-col:last-child {
+        border-bottom: none;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-left,
+      .contact-right {
+        grid-column: span 12;
+        border-left: none;
+        padding-left: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        display: none;
+      }
+
+      .hero-side {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-frame {
+        max-width: 300px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-cell {
+        padding: 24px 0;
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .stat-cell:last-child {
+        border-bottom: none;
+      }
+
+      .story-cols,
+      .traits-bar {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .cap-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .project-top {
+        padding: 22px 20px;
+      }
+
+      .project-id-block,
+      .project-proof-wrap {
+        grid-column: span 12;
+        align-items: flex-start;
+      }
+
+      .project-col {
+        padding: 22px 20px;
+      }
+
+      .project-scope-bar {
+        padding: 14px 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      .topbar, .filter-bar, .hero-actions {
+        display: none !important;
+      }
+      .project-card.is-hidden {
+        display: block !important;
+      }
+      body, .hero, .contact-band {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span>HÀ GIANG</span>
+        <span class="brand-tag">/ NR GLOBAL</span>
+      </a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">01. Giới thiệu</a>
+        <a href="#nang-luc">02. Năng lực</a>
+        <a href="#du-an">03. Dự án thực tế</a>
+        <a href="#quy-trinh">04. Quy trình</a>
+      </nav>
+      <a href="#lien-he" class="topbar-cta">Kết nối →</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-main">
+        <div>
+          <div class="hero-kicker">
+            <span class="accent-square" aria-hidden="true"></span>
+            <span>HỒ SƠ NĂNG LỰC · PROJECT MANAGER</span>
+            <span>—</span>
+            <span>NR GLOBAL</span>
+          </div>
+          <h1 class="hero-title" style="margin-top: 22px;">Hà Giang</h1>
+          <p class="hero-role">
+            <strong>Trưởng nhóm Marketing</strong> — Điều phối và triển khai các dự án Marketing, trọng tâm là <strong>Hệ thống Marketing Online</strong> đồng bộ cho doanh nghiệp.
+          </p>
+        </div>
+
+        <div class="hero-motto">
+          <div class="hero-motto-label">Châm ngôn làm nghề</div>
+          <p>“Làm mới những khái niệm cũ và tạo ra sự khác biệt trong từng dự án.”</p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#du-an" class="btn-primary">Xem 03 dự án tiêu biểu →</a>
+          <a href="https://canva.link/" target="_blank" rel="noopener noreferrer" class="btn-outline-dark">Portfolio cá nhân ↗</a>
+        </div>
+      </div>
+
+      <aside class="hero-side" aria-label="Thông tin tóm tắt">
+        <!-- Thay ảnh thật bằng cách đặt <img src="avatar.jpg" alt="Hà Giang — Trưởng nhóm Marketing NR Global" /> vào trong .portrait-frame -->
+        <div class="portrait-frame">
+          <div class="portrait-placeholder-top">
+            <span>FIG. 01 — PORTRAIT</span>
+            <span>NR GLOBAL</span>
+          </div>
+          <div class="portrait-monogram" aria-hidden="true">HG</div>
+          <div class="portrait-caption">
+            <span>Hà Giang</span>
+            <span>Marketing Lead</span>
+          </div>
+        </div>
+
+        <div class="hero-meta-table">
+          <div class="hero-meta-row">
+            <span>Vai trò</span>
+            <span>Trưởng nhóm Marketing / PM</span>
+          </div>
+          <div class="hero-meta-row">
+            <span>Đơn vị</span>
+            <span>NR Global</span>
+          </div>
+          <div class="hero-meta-row">
+            <span>Chuyên môn</span>
+            <span>Hệ thống Marketing Online</span>
+          </div>
+          <div class="hero-meta-row">
+            <span>Đồng hành</span>
+            <span>Gói 6 tháng – 1 năm</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Những con số biết nói -->
+  <section class="stats-strip" aria-label="Những con số biết nói">
+    <div class="container stats-grid">
+      <div class="stat-cell">
+        <div class="stat-num">05<span>+</span></div>
+        <div class="stat-desc">Năm gắn bó cùng NR Global từ thực tập sinh đến Trưởng nhóm quản trị dự án.</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">100<span>+</span></div>
+        <div class="stat-desc">Doanh nghiệp &amp; đối tác vừa và lớn đã đồng hành tăng trưởng bền vững.</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">20<span>+</span></div>
+        <div class="stat-desc">Nhân sự cấp trung đang trực tiếp điều phối và quản lý chất lượng triển khai.</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">6–12<span>th</span></div>
+        <div class="stat-desc">Chu kỳ đồng hành sâu qua gói Hệ thống Marketing Online toàn diện.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01. Hành trình & Giới thiệu -->
+  <section id="gioi-thieu" class="section">
+    <div class="container section-grid">
+      <div class="section-aside">
+        <span class="meta-label">01 / Giới thiệu</span>
+        <h2 class="section-title">Hành trình đến với NR Global</h2>
+        <p class="section-sub">
+          Tốt nghiệp chuyên ngành Digital Marketing, đi qua nhiều ngành nghề khác nhau trước khi gắn bó trọn vẹn với vai trò Project Manager.
+        </p>
+      </div>
+
+      <div class="section-body">
+        <p class="story-lead">
+          Xin chào quý đối tác, mình là Hà Giang. Ngay từ khi còn ngồi trên ghế nhà trường, mình đã bén duyên với công ty ở vị trí thực tập sinh Marketing — và may mắn đồng hành cùng <strong>NR Global hơn 5 năm</strong> tính đến hiện tại.
+        </p>
+
+        <div class="story-cols">
+          <p>
+            Mình tốt nghiệp chuyên ngành Digital Marketing, từng tiếp xúc nhiều lĩnh vực khác nhau, nhưng có lẽ vị trí Project Manager đã chọn mình. Mình nhạy cảm, cầu toàn, cầu tiến và thích viết từ những điều quan sát, chiêm nghiệm, đọc, nghe, học và xem mỗi ngày — những thói quen đang bổ trợ trực tiếp cho tư duy điều phối dự án hiện tại.
+          </p>
+          <p>
+            Sơ bộ giới thiệu ngắn gọn về bản thân là như vậy, dù phía sau mỗi người luôn có nhiều bản ngã và thái cực khác nhau. Ở hồ sơ này, mình chọn giữ lại những điều rõ nét nhất trong cách mình nghĩ và cách mình làm nghề cùng đối tác.
+          </p>
+        </div>
+
+        <div class="traits-bar" aria-label="Phong cách làm việc">
+          <div class="trait-item">
+            <span class="trait-idx">[01]</span>
+            <span class="trait-name">Nhạy cảm &amp; Thấu hiểu</span>
+          </div>
+          <div class="trait-item">
+            <span class="trait-idx">[02]</span>
+            <span class="trait-name">Cầu toàn &amp; Chỉn chu</span>
+          </div>
+          <div class="trait-item">
+            <span class="trait-idx">[03]</span>
+            <span class="trait-name">Cầu tiến &amp; Quan sát</span>
+          </div>
+          <div class="trait-item">
+            <span class="trait-idx">[04]</span>
+            <span class="trait-name">Tạo khác biệt từng dự án</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. Tôi giúp gì cho khách hàng? -->
+  <section id="nang-luc" class="section">
+    <div class="container section-grid">
+      <div class="section-aside">
+        <span class="meta-label">02 / Giá trị mang lại</span>
+        <h2 class="section-title">Tôi giúp gì cho khách hàng?</h2>
+        <p class="section-sub">
+          Tập trung vào tính đồng bộ giữa chiến lược thương hiệu, vận hành đa kênh và hiệu quả chuyển đổi thực tế.
+        </p>
+      </div>
+
+      <div class="section-body">
+        <div class="cap-list">
+          <div class="cap-row">
+            <div class="cap-num">01</div>
+            <div class="cap-heading">Thấu hiểu &amp; Đồng hành dài hạn</div>
+            <div class="cap-text">
+              Thấu hiểu khách hàng là ưu tiên hàng đầu để đồng hành qua gói Hệ thống Marketing Online kéo dài 6 tháng đến 1 năm — nắm rõ khách hàng muốn gì và cần làm gì ở hiện tại lẫn tương lai.
+            </div>
+          </div>
+
+          <div class="cap-row">
+            <div class="cap-num">02</div>
+            <div class="cap-heading">Đầu mối điều phối liên phòng ban</div>
+            <div class="cap-text">
+              Đóng vai trò cầu nối trọng yếu giữa khách hàng và các bộ phận chuyên môn, đảm bảo dự án vận hành đúng tiến độ, đúng chất lượng và đạt hiệu quả thực tế.
+            </div>
+          </div>
+
+          <div class="cap-row">
+            <div class="cap-num">03</div>
+            <div class="cap-heading">Kế hoạch Nội dung &amp; Thương hiệu</div>
+            <div class="cap-text">
+              Xây dựng kế hoạch hình ảnh và nội dung bài bản; kiến tạo bộ nhận diện cho thương hiệu mới hoặc tái định vị, làm mới thương hiệu đã có trên thị trường.
+            </div>
+          </div>
+
+          <div class="cap-row">
+            <div class="cap-num">04</div>
+            <div class="cap-heading">Chiến lược Truyền thông số</div>
+            <div class="cap-text">
+              Định hướng chiến lược quảng bá sản phẩm và truyền thông thương hiệu đồng bộ trên các nền tảng số phù hợp với đặc thù từng ngành hàng.
+            </div>
+          </div>
+
+          <div class="cap-row">
+            <div class="cap-num">05</div>
+            <div class="cap-heading">Chiến lược Quảng cáo Meta &amp; Google</div>
+            <div class="cap-text">
+              Thiết kế chiến lược Ads trên Meta và Google sát theo từng phân khúc thị trường, nhóm đối tượng mục tiêu và hành vi ra quyết định của khách hàng.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. Dự án thực tế -->
+  <section id="du-an" class="section projects-section">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <span class="meta-label">03 / Case Study</span>
+          <h2 class="section-title" style="margin-top: 12px;">Dự án thực tế đã triển khai</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Lọc dự án theo lĩnh vực">
+          <button class="filter-btn is-active" type="button" data-filter="all">Tất cả (03)</button>
+          <button class="filter-btn" type="button" data-filter="hotel">Khách sạn</button>
+          <button class="filter-btn" type="button" data-filter="spa">Spa &amp; Làm đẹp</button>
+          <button class="filter-btn" type="button" data-filter="travel">Du lịch &amp; Tour</button>
+        </div>
+      </div>
+
+      <div class="project-list">
+        <!-- Dự án 1 -->
+        <article class="project-card" data-category="hotel">
+          <div class="project-top">
+            <div class="project-id-block">
+              <div class="project-kicker">DỰ ÁN 01 · LĨNH VỰC KHÁCH SẠN</div>
+              <h3 class="project-name">Thành Danh Hotel</h3>
+              <p class="project-subtitle">Hệ thống Marketing Online &amp; Đồng bộ quản lý vận hành khách sạn</p>
+            </div>
+            <div class="project-proof-wrap">
+              <a href="https://thanhdanhhotel.vn/" target="_blank" rel="noopener noreferrer" class="proof-link">
+                Xem minh chứng ↗
+              </a>
+              <span class="proof-domain">thanhdanhhotel.vn</span>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div class="project-col">
+              <div class="project-col-title">Khách cần <span>01</span></div>
+              <p>Xây dựng hệ thống Online Marketing và quản lý khách sạn đồng bộ:</p>
+              <ul>
+                <li><strong>Branding:</strong> Logo và bộ nhận diện thương hiệu khách sạn.</li>
+                <li><strong>Website &amp; Maps:</strong> Thiết kế website, khởi tạo và tối ưu Google Maps.</li>
+                <li><strong>Social Media:</strong> Xây dựng Facebook, TikTok, Instagram.</li>
+                <li><strong>OTA &amp; KiotViet:</strong> Mở bán Booking.com, Agoda, Traveloka, Trip.com và kết nối API/Channel Manager đồng bộ về KiotViet.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
+              <ul>
+                <li>Nghiên cứu, phân tích nhu cầu và lên ý tưởng triển khai hệ sinh thái Digital Marketing toàn diện từ nhận diện, định hướng UI/UX Website, Google Maps, Social Media đến các kênh OTA.</li>
+                <li>Phụ trách thiết lập luồng kết nối các kênh bán phòng OTA với phần mềm quản lý KiotViet nhằm đồng bộ truyền thông, kinh doanh và vận hành.</li>
+                <li>Quản lý, điều phối và kiểm soát chất lượng xuyên suốt từ tiếp nhận nhu cầu đến khi bàn giao hệ thống.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
+              <ul>
+                <li>Hoàn thiện hệ sinh thái Digital Marketing đầy đủ: bộ nhận diện, ấn phẩm, Website, Google Maps, Social Media và 04 kênh OTA.</li>
+                <li>Vận hành luồng đồng bộ dữ liệu đặt phòng giữa OTA và KiotViet tập trung.</li>
+                <li>Tạo nền tảng thương hiệu chuyên nghiệp, mở rộng thị trường và tối ưu năng lực kinh doanh trực tuyến.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-scope-bar">
+            <strong>Phạm vi:</strong>
+            <span>Branding</span> · <span>UI/UX Website</span> · <span>Google Maps</span> · <span>Social Media</span> · <span>4 Kênh OTA</span> · <span>Channel Manager / KiotViet</span>
+          </div>
+        </article>
+
+        <!-- Dự án 2 -->
+        <article class="project-card" data-category="spa">
+          <div class="project-top">
+            <div class="project-id-block">
+              <div class="project-kicker">DỰ ÁN 02 · LĨNH VỰC SPA &amp; CHĂM SÓC SẮC ĐẸP</div>
+              <h3 class="project-name">PAM Spa Sora</h3>
+              <p class="project-subtitle">Tái nhận diện thương hiệu &amp; Hệ sinh thái Digital Marketing đa điểm chạm</p>
+            </div>
+            <div class="project-proof-wrap">
+              <a href="https://pamspasora.com/" target="_blank" rel="noopener noreferrer" class="proof-link">
+                Xem minh chứng ↗
+              </a>
+              <span class="proof-domain">pamspasora.com</span>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div class="project-col">
+              <div class="project-col-title">Khách cần <span>01</span></div>
+              <ul>
+                <li>Tái nhận diện thương hiệu và xây dựng hệ sinh thái Digital Marketing toàn diện cho ngành Spa, làm đẹp.</li>
+                <li>Làm mới hình ảnh thương hiệu, xây dựng Website, phát triển Social Media, thiết lập Google Maps, sản xuất nội dung đa định dạng và triển khai SEO.</li>
+                <li>Đồng bộ các điểm chạm trực tuyến để nâng giá trị thương hiệu và phát triển bền vững.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
+              <ul>
+                <li>Nghiên cứu nhu cầu, xây dựng định hướng tái nhận diện: điều chỉnh logo, quy chuẩn thương hiệu và định hướng giao diện UI/UX Website.</li>
+                <li>Khởi tạo và tối ưu Google Maps, phát triển Social Media, sản xuất nội dung đa định dạng và chạy quảng cáo Facebook Ads, Google Ads.</li>
+                <li>Quản trị danh tiếng trực tuyến, tối ưu phản hồi đánh giá trên Google Maps; điều phối tiến độ và kiểm soát chất lượng dự án.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
+              <ul>
+                <li>Bàn giao hệ sinh thái Digital Marketing đồng bộ từ tái nhận diện, Website, Social Media, Google Maps đến nội dung và quảng cáo trực tuyến.</li>
+                <li>Nâng cao tính chuyên nghiệp của hình ảnh thương hiệu trong mắt khách hàng.</li>
+                <li>Mở rộng khả năng tiếp cận khách hàng tiềm năng và gia tăng cơ hội chuyển đổi đặt lịch dịch vụ.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-scope-bar">
+            <strong>Phạm vi:</strong>
+            <span>Rebranding</span> · <span>UI/UX Website</span> · <span>SEO</span> · <span>Google Maps ORM</span> · <span>Facebook &amp; Google Ads</span>
+          </div>
+        </article>
+
+        <!-- Dự án 3 -->
+        <article class="project-card" data-category="travel">
+          <div class="project-top">
+            <div class="project-id-block">
+              <div class="project-kicker">DỰ ÁN 03 · LĨNH VỰC DU LỊCH &amp; TOUR</div>
+              <h3 class="project-name">Beyond Hoi An</h3>
+              <p class="project-subtitle">Định hướng “Discover Authentic Hoi An Through Local Eyes” tiếp cận khách quốc tế</p>
+            </div>
+            <div class="project-proof-wrap">
+              <a href="https://beyondhoian.com/" target="_blank" rel="noopener noreferrer" class="proof-link">
+                Xem minh chứng ↗
+              </a>
+              <span class="proof-domain">beyondhoian.com</span>
+            </div>
+          </div>
+
+          <div class="project-columns">
+            <div class="project-col">
+              <div class="project-col-title">Khách cần <span>01</span></div>
+              <ul>
+                <li>Xây dựng hệ sinh thái Digital Marketing toàn diện cho dịch vụ du lịch và Tour: Website, Social Media, nội dung đa định dạng, SEO và Google Business Profile.</li>
+                <li>Truyền tải trải nghiệm du lịch chân thực, văn hóa, ẩm thực và bản sắc Hội An đến du khách quốc tế.</li>
+                <li>Tăng độ nhận diện thương hiệu và tối ưu cơ hội chuyển đổi đặt Tour trực tuyến.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Tôi trực tiếp làm <span>02</span></div>
+              <ul>
+                <li>Nghiên cứu khách hàng, định hướng UI/UX Website, khởi tạo Social Media và tối ưu Google Business Profile.</li>
+                <li>Trực tiếp triển khai &amp; kiểm duyệt nội dung truyền thông, thiết kế ấn phẩm, biên tập video, viết bài chuẩn SEO và tối ưu từ khóa.</li>
+                <li>Lên ý tưởng chiến dịch quảng bá sản phẩm Tour, chương trình ưu đãi; điều phối nhân sự và kiểm soát chất lượng xuyên suốt.</li>
+              </ul>
+            </div>
+
+            <div class="project-col">
+              <div class="project-col-title">Kết quả bàn giao <span>03</span></div>
+              <ul>
+                <li>Hoàn thiện hệ sinh thái Marketing đồng bộ từ Website, Social Media, Google Maps đến hệ thống bài viết SEO.</li>
+                <li>Định hình hình ảnh thương hiệu chuyên nghiệp, đa dạng điểm chạm nội dung bản địa.</li>
+                <li>Tạo nền tảng tiếp cận du khách quốc tế, thúc đẩy chuyển đổi đặt Tour và tăng trưởng bền vững.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-scope-bar">
+            <strong>Phạm vi:</strong>
+            <span>UI/UX Website</span> · <span>SEO &amp; Content</span> · <span>Video &amp; Ấn phẩm</span> · <span>Google Business Profile</span> · <span>Campaign Tour</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Quy trình hỗ trợ khách hàng -->
+  <section id="quy-trinh" class="section">
+    <div class="container section-grid">
+      <div class="section-aside">
+        <span class="meta-label">04 / Quy trình đồng hành</span>
+        <h2 class="section-title">Tôi hỗ trợ khách hàng như thế nào?</h2>
+        <p class="section-sub">
+          Rõ ràng ở từng giai đoạn, minh bạch đầu việc và luôn có định hướng kế tiếp sau khi nghiệm thu.
+        </p>
+      </div>
+
+      <div class="section-body">
+        <div class="process-grid">
+          <div class="process-step">
+            <div>
+              <div class="process-num">01</div>
+              <h3 class="process-title" style="margin-top: 20px;">Trước triển khai</h3>
+              <p class="process-desc">
+                Lắng nghe, thấu hiểu nhu cầu khách hàng, nghiên cứu thị trường và hiện trạng doanh nghiệp. Từ đó tư vấn, đề xuất giải pháp và xây dựng định hướng Marketing sát mục tiêu kinh doanh.
+              </p>
+            </div>
+            <div class="process-foot">Giai đoạn: Khảo sát &amp; Định hướng</div>
+          </div>
+
+          <div class="process-step">
+            <div>
+              <div class="process-num">02</div>
+              <h3 class="process-title" style="margin-top: 20px;">Trong triển khai</h3>
+              <p class="process-desc">
+                Là đầu mối kết nối giữa khách hàng và đội ngũ chuyên môn. Trực tiếp lập kế hoạch, điều phối nhân sự, quản lý tiến độ, kiểm soát chất lượng, cập nhật kết quả và xử lý phát sinh kịp thời.
+              </p>
+            </div>
+            <div class="process-foot">Giai đoạn: Điều phối &amp; Kiểm soát</div>
+          </div>
+
+          <div class="process-step">
+            <div>
+              <div class="process-num">03</div>
+              <h3 class="process-title" style="margin-top: 20px;">Khi bàn giao</h3>
+              <p class="process-desc">
+                Kiểm tra, nghiệm thu, tổng hợp kết quả và bàn giao đầy đủ hạng mục. Hướng dẫn khách hàng quản trị, vận hành hệ thống và đề xuất định hướng Marketing cho giai đoạn tiếp theo.
+              </p>
+            </div>
+            <div class="process-foot">Giai đoạn: Nghiệm thu &amp; Chuyển giao</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liên hệ & Footer -->
+  <footer id="lien-he" class="contact-band">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <span class="meta-label" style="color: var(--dark-ink-2);">05 / Kết nối hợp tác</span>
+          <h2 class="contact-title">Sẵn sàng đồng hành cùng hệ thống Marketing của doanh nghiệp bạn.</h2>
+          <p class="contact-note">
+            Mọi trao đổi dự án, tư vấn gói Hệ thống Marketing Online (6 tháng – 1 năm) và đặt lịch làm việc được tiếp nhận trực tiếp qua các kênh chính thức của công ty NR Global.
+          </p>
+        </div>
+
+        <div class="contact-right">
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-item-label">Họ tên</span>
+              <span class="contact-item-val">Hà Giang</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label">Chức danh</span>
+              <span class="contact-item-val">Trưởng nhóm Marketing (PM)</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label">Kênh liên hệ</span>
+              <span class="contact-item-val">Các kênh chính thức của NR Global</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label">Portfolio cá nhân</span>
+              <span class="contact-item-val">
+                <a href="https://canva.link/" target="_blank" rel="noopener noreferrer">canva.link ↗</a>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://canva.link/" target="_blank" rel="noopener noreferrer" class="btn-primary">Mở Portfolio Canva ↗</a>
+            <button type="button" class="btn-outline-dark" onclick="window.print()" style="background: transparent; cursor: pointer;">Lưu bản PDF</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© HÀ GIANG · NR GLOBAL</span>
+        <span>HỒ SƠ NĂNG LỰC — HỆ THỐNG MARKETING ONLINE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Lọc Case Study theo lĩnh vực
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        projectCards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+
+    // Active nav highlight theo vị trí cuộn
+    const navLinks = document.querySelectorAll('.nav a');
+    const sections = Array.from(navLinks)
+      .map((a) => document.querySelector(a.getAttribute('href')))
+      .filter(Boolean);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach((link) => {
+              link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+            });
+          }
+        });
+      },
+      { rootMargin: '-25% 0px -65% 0px' }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+  </script>
+</body>
+</html>
