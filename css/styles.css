@@ -194,52 +194,13 @@ strong { font-weight: 600; color: var(--text); }
   color: var(--accent);
   padding: 8px 4px 4px 0;
 }
-/* Hai lớp chữ chồng cùng một ô: "NR GLOBAL" khi tên lớn ở hero còn trên màn hình, "Hà Giang"
-   khi tên lớn đã trôi đi. Có JS và cho phép chuyển động: cả hai được thay bằng SVG đường viền
-   glyph thật (tools/brand_morph.py); từng nét rời NR GLOBAL, bay theo cung, uốn thành Hà Giang. */
+/* Tên ở góc trên trái chỉ hiện khi chữ ký lớn ở hero đã trôi khỏi màn hình, "viết" từ trái sang */
 .brand { position: relative; }
-.brand-org,
-.brand-name { grid-area: 1 / 1; }
-.brand-org {
-  font-family: var(--f-serif);
-  font-size: .9375rem;
-  font-weight: 600;
-  letter-spacing: var(--track-wide);
-  text-transform: uppercase;
-  color: var(--text);
-  white-space: nowrap;
-  display: none;
-}
-.js .brand-org { display: block; }
-.js .site-head:not(.show-brand) .brand-name,
-.js .site-head.show-brand .brand-org { visibility: hidden; }
-
-.brand-morph {
-  display: none;
-  position: absolute;
-  top: calc(50% + 2px);
-  translate: 0 -50%;
-  overflow: visible;
-  pointer-events: none;
-}
-/* bm:css */
-.brand-morph { left: -0.068em; width: 4.114em; height: 1.322em; }
-/* /bm:css */
-.brand.has-morph .brand-org,
-.brand.has-morph .brand-name { visibility: hidden; }
-.brand.has-morph .brand-morph { display: block; }
-.bm-from,
-.bm-rest-a { fill: var(--text); }
-.bm-to,
-.bm-rest-b { fill: var(--accent); }
-.bm-flow {
-  fill: var(--accent);
-  fill-opacity: .1;
-  fill-rule: evenodd;
-  stroke: var(--accent);
-  stroke-width: .9px;
-  stroke-linejoin: round;
-  vector-effect: non-scaling-stroke;
+.js .site-head:not(.show-brand) .brand-name { clip-path: inset(-40% 104% -40% -8%); }
+.js .site-head.show-brand .brand-name { clip-path: inset(-40% -8% -40% -8%); }
+@media (prefers-reduced-motion: no-preference) {
+  .brand-name { transition: clip-path .5s var(--ease); }
+  .site-head.show-brand .brand-name { transition: clip-path 1.2s cubic-bezier(.5, .05, .3, 1); }
 }
 
 .site-nav {
@@ -487,10 +448,10 @@ strong { font-weight: 600; color: var(--text); }
 .motto::after {
   content: "";
   display: block;
-  width: 72px;
+  width: 36px;
   height: 1px;
-  margin: 22px auto 0;
-  background: var(--text);
+  margin: 20px auto 0;
+  background: var(--deco, var(--text));
 }
 
 .keywords {
@@ -528,31 +489,42 @@ strong { font-weight: 600; color: var(--text); }
 }
 
 .fact {
-  padding: clamp(32px, 4vw, 52px) clamp(16px, 2.2vw, 32px) clamp(36px, 4.4vw, 56px);
+  padding: clamp(16px, 2vw, 26px) clamp(16px, 2.2vw, 32px) clamp(18px, 2.2vw, 28px);
   border-left: 1px solid var(--c-walnut-line);
 }
 .fact:first-child { border-left: 0; padding-left: 0; }
 
 .fact-num {
-  font-size: clamp(2.8rem, 2rem + 2.6vw, 4.4rem);
-  font-weight: 300;
+  font-family: var(--f-serif);
+  font-size: clamp(2rem, 1.6rem + 1.3vw, 2.8rem);
+  font-style: italic;
+  font-weight: 400;
   line-height: 1;
-  letter-spacing: -.01em;
+  letter-spacing: 0;
   color: var(--on-table);
-  font-variant-numeric: lining-nums tabular-nums;
+  font-variant-numeric: oldstyle-nums proportional-nums;
 }
 .fact-num .plus {
   margin-left: .06em;
   font-size: .6em;
   vertical-align: .5em;
-  color: var(--on-table-2);
+  color: var(--deco-table, var(--on-table-2));
+}
+
+.fact-num .dash {
+  display: inline-block;
+  margin: 0 -.03em;
+  transform: translateY(-.04em) scaleX(.75);
+  color: var(--deco-table, var(--on-table-2));
 }
 
 .fact-text {
-  margin-top: 14px;
-  max-width: 27ch;
-  font-size: var(--fs-sm);
-  line-height: 1.5;
+  margin-top: 12px;
+  max-width: 30ch;
+  font-size: .6875rem;
+  line-height: 1.7;
+  letter-spacing: .14em;
+  text-transform: uppercase;
   color: var(--on-table-2);
 }
 
@@ -590,11 +562,11 @@ strong { font-weight: 600; color: var(--text); }
   color: var(--text-3);
 }
 .kicker-num {
+  color: var(--deco-num, var(--accent));
   font-size: 1.05rem;
   font-style: italic;
   font-weight: 500;
   letter-spacing: .04em;
-  color: var(--accent);
 }
 
 .sec-title {
@@ -890,6 +862,22 @@ strong { font-weight: 600; color: var(--text); }
   color: var(--text);
 }
 
+.socials { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.social {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--text);
+  transition: background-color .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease);
+}
+.social svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.social svg .fill { fill: currentColor; stroke: none; }
+.social:hover,
+.social:focus-visible { background: var(--deco-strong, var(--accent)); border-color: var(--deco-strong, var(--accent)); color: #fff; transform: translateY(-2px); }
+
 .contact-links {
   display: flex;
   flex-wrap: wrap;
@@ -904,7 +892,7 @@ strong { font-weight: 600; color: var(--text); }
   text-align: right;
 }
 .sign-off {
-  font-size: 1.125rem;
+  font-size: 1.5rem;
   font-style: italic;
   color: var(--text-2);
 }
@@ -914,13 +902,6 @@ strong { font-weight: 600; color: var(--text); }
   font-size: clamp(3.4rem, 2.6rem + 3vw, 5.6rem);
   line-height: 1;
   white-space: nowrap;
-}
-.sign-role {
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: var(--track-caps);
-  text-transform: uppercase;
-  color: var(--text-2);
 }
 
 /* ---------- Chân trang: mép bàn gỗ ---------- */
@@ -1116,13 +1097,13 @@ strong { font-weight: 600; color: var(--text); }
       justify-items: center;
       position: fixed;
       right: clamp(14px, 1.6vw, 28px);
-      top: 50%;
+      bottom: clamp(28px, 6vh, 64px);
       z-index: 65;
       width: 64px;
-      translate: 0 -50%;
       pointer-events: none;
-      opacity: var(--dl-o, 0);
+      opacity: calc(var(--dl-o, 0) * (1 - var(--dark, 0)));
       color: var(--text-3);
+      transition: opacity .35s ease;
     }
   }
   .dial-face { width: 64px; height: 36px; overflow: visible; }
@@ -1135,7 +1116,7 @@ strong { font-weight: 600; color: var(--text); }
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: var(--accent);
+    background: var(--deco-strong, var(--accent));
     box-shadow: 0 0 0 4px rgba(142, 27, 31, .12);
     transform: rotate(var(--ang, 0deg)) translateX(-27px);
   }
@@ -1319,7 +1300,6 @@ strong { font-weight: 600; color: var(--text); }
   :root { --head-h: 64px; }
 
   .brand { font-size: 1.9rem; }
-  .brand-org { font-size: .8125rem; letter-spacing: .26em; }
   .menu-btn { display: inline-flex; }
 
   .js .site-nav {
@@ -1411,6 +1391,7 @@ strong { font-weight: 600; color: var(--text); }
 
   .info div { flex-direction: column; gap: 4px; }
   .info dd { text-align: left; }
+  .socials { justify-content: flex-start; }
 
   .sign { justify-self: start; text-align: left; }
 }
@@ -1418,6 +1399,29 @@ strong { font-weight: 600; color: var(--text); }
 /* ==========================================================================
    In / Lưu PDF
    ========================================================================== */
+/* ==========================================================================
+   Màu phụ: xanh cổ vịt + vàng nắng (đối trọng với đỏ đô)
+   ========================================================================== */
+:root {
+  --teal: #2F6B6B;
+  --teal-deep: #24504F;
+  --teal-line: #3A6463;
+  --teal-soft: #D6E3DE;
+  --gold: #E0B04A;
+  --deco: var(--teal);
+  --deco-strong: var(--teal);
+  --deco-num: var(--teal);
+  --deco-table: var(--gold);
+}
+.table, .site-foot { background: var(--teal-deep); border-top-color: var(--teal-line); }
+.fact, .fact:nth-child(n) { border-color: var(--teal-line); }
+.fact-num { color: var(--gold); }
+#quy-trinh { background-color: var(--teal-soft); }
+.story strong { color: var(--teal); }
+.hero-links .text-link--accent { padding: 9px 16px; background: var(--teal); color: var(--c-cream); border-radius: 2px; transition: background-color .3s var(--ease); }
+.hero-links .text-link--accent:hover,
+.hero-links .text-link--accent:focus-visible { background: var(--teal-deep); color: var(--c-cream); }
+
 @media print {
   .botan, .petals { display: none !important; }
   @page { margin: 14mm; }
